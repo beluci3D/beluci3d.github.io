@@ -1,20 +1,53 @@
 {
- "updatedAt": "2026-11-27T23:28:30.329Z",
+ "updatedAt": "2026-11-28T17:34:10.067Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
   "title": "Beluci ",
   "url": "https://www.youtube.com/@Belutschy",
-  "subscribers": "100",
-  "videoCount": "99"
+  "subscribers": "116",
+  "videoCount": "102"
  },
  "videos": [
+  {
+   "id": "GPGu5c-cHuY",
+   "title": "Scammers Steal Crypto by Sending You Money 🚨 #shorts",
+   "published": "2026-11-28T17:00:39+00:00",
+   "description": "Address poisoning: scammers send a tiny transaction from a lookalike address so it appears in your history. Always check the whole address. Not financial advice.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #crypto #scam #staysafe",
+   "views": 0,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/GPGu5c-cHuY",
+   "thumb": "assets/yt/GPGu5c-cHuY.webp"
+  },
+  {
+   "id": "YB5XNu1DhHQ",
+   "title": "10 Useful Things to 3D Print (That You'll Actually Use)",
+   "published": "2026-11-28T15:00:21+00:00",
+   "description": "Bought a 3D printer and don't know what to print? Here are 10 genuinely useful prints for your desk, home, kitchen and electronics, plus where to find the best free models.\n\nChapters:\n0:00 Intro\n0:15 1–3 · Desk & cables\n0:36 4–6 · Organizing\n1:03 7–8 · Kitchen & home\n1:21 9–10 · Electronics\n1:42 Where to find models\n1:56 Measure first\n2:13 Recap\n2:23 Design your own\n2:46 Pick the right material\n3:",
+   "views": 0,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=YB5XNu1DhHQ",
+   "thumb": "assets/yt/YB5XNu1DhHQ.webp"
+  },
+  {
+   "id": "dnM1B4_3lFI",
+   "title": "A Computer Smaller Than a Grain of Rice 🔬 #shorts",
+   "published": "2026-11-28T11:00:36+00:00",
+   "description": "In 2018 the University of Michigan built a computer just 0.3 mm on each side, with a processor, memory and temperature sensor, powered by light.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #tech #computer #science",
+   "views": 49,
+   "likes": 1,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/dnM1B4_3lFI",
+   "thumb": "assets/yt/dnM1B4_3lFI.webp"
+  },
   {
    "id": "EB2USt3EbpM",
    "title": "There's a Maker Chip in Your Smart Plug 🔌 #shorts",
    "published": "2026-11-27T17:00:36+00:00",
    "description": "Many budget smart plugs and bulbs used Espressif chips like the ESP8266, which is why makers can run open source firmware like Tasmota or ESPHome. Never open devices while plugged in.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #smarthome #esp32 #tasmota",
-   "views": 9,
+   "views": 26,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/EB2USt3EbpM",
@@ -25,7 +58,7 @@
    "title": "Resin vs FDM: Which 3D Printer Should You Buy?",
    "published": "2026-11-27T15:00:13+00:00",
    "description": "Resin printers give incredible detail, filament printers give strong, practical parts. I compare detail, strength, size, mess and cost so you know which 3D printer is right for you.\n\nChapters:\n0:00 Intro\n0:16 How FDM works\n0:31 How resin works\n0:54 Detail\n1:11 The mess\n1:33 Strength & size\n1:52 Comparison\n2:05 Which one to buy\n2:23 Running costs\n2:46 Where to put it\n3:08 Who should buy what\n3:29 O",
-   "views": 4,
+   "views": 23,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=RHdm4mRcps4",
@@ -36,7 +69,7 @@
    "title": "Your ESP32 Can Feel Touch (No Sensor!) ✋ #shorts",
    "published": "2026-11-27T11:00:17+00:00",
    "description": "The original ESP32 has 10 capacitive touch pins. A wire, coin or aluminum foil becomes a touch button with one line of code.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #esp32 #arduino #diy",
-   "views": 36,
+   "views": 72,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/vdeaNjgilZg",
@@ -47,8 +80,8 @@
    "title": "Your Car Key Never Sends the Same Code Twice 🔑 #shorts",
    "published": "2026-11-26T17:00:13+00:00",
    "description": "Modern car remotes use rolling codes: every code works only once, so a recorded signal is useless.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #tech #cars #security",
-   "views": 8,
-   "likes": 0,
+   "views": 12,
+   "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/8LnnbUurBsQ",
    "thumb": "assets/yt/8LnnbUurBsQ.webp"
@@ -58,7 +91,7 @@
    "title": "5 Calibration Tests That Fix Most 3D Prints",
    "published": "2026-11-26T15:00:33+00:00",
    "description": "Most bad prints are a calibration problem. Do these 5 tests in the right order: temperature tower, flow rate, pressure advance, retraction and dimensions.\n\nChapters:\n0:00 Intro\n0:14 The right order\n0:35 1 · Temperature tower\n0:56 2 · Flow rate\n1:19 3 · Pressure advance\n1:44 4 · Retraction test\n1:58 5 · Check dimensions\n2:20 Final check\n2:32 Recap\n2:58 Check the mechanics first\n3:19 Save your profi",
-   "views": 25,
+   "views": 29,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=GiSHh4lQkU8",
@@ -91,7 +124,7 @@
    "title": "First Layer Won't Stick? 7 Fixes for Bed Adhesion",
    "published": "2026-11-25T15:00:21+00:00",
    "description": "Prints letting go of the bed? These 7 fixes solve bed adhesion problems in almost every case: cleaning, z-offset, bed temperature, first layer speed, brim, build surface and drafts.\n\nChapters:\n0:00 Intro\n0:14 1 · Clean the bed\n0:37 2 · Level & z-offset\n0:58 3 · Bed temperature\n1:14 4 · Slow first layer\n1:33 5 · Brim & mouse ears\n1:53 6 · Build surface\n2:24 7 · No drafts\n2:41 Checklist\n2:52 Warping",
-   "views": 15,
+   "views": 16,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=mxfvvKKlHYE",
@@ -102,44 +135,11 @@
    "title": "Satoshi's 1.1 Million Bitcoin Have Never Moved #shorts",
    "published": "2026-11-25T11:00:35+00:00",
    "description": "Researcher Sergio Lerner found a pattern in the earliest blocks suggesting one miner, widely believed to be Satoshi, mined ~1.1 million BTC. They have never moved. Not financial advice.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #satoshi #crypto",
-   "views": 25,
+   "views": 27,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/4LxNpFRUHto",
    "thumb": "assets/yt/4LxNpFRUHto.webp"
-  },
-  {
-   "id": "QcLjJ5qI654",
-   "title": "This 3D Print Pattern Is Math From 1970 🌀 #shorts",
-   "published": "2026-11-24T17:00:34+00:00",
-   "description": "The gyroid infill was described by NASA scientist Alan Schoen in 1970. It's strong in every direction and prints smoothly.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #math #infill",
-   "views": 561,
-   "likes": 3,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/QcLjJ5qI654",
-   "thumb": "assets/yt/QcLjJ5qI654.webp"
-  },
-  {
-   "id": "JZecvYKi3CY",
-   "title": "How to Stop Stringing in 3D Prints (6 Fixes That Work)",
-   "published": "2026-11-24T15:00:32+00:00",
-   "description": "Thin hairs all over your prints? Here are 6 fixes for stringing, from the most likely cause to the least: dry filament, temperature, retraction, travel, wipe & z-hop, and your nozzle.\n\nChapters:\n0:00 Intro\n0:15 Why it happens\n0:34 1 · Dry your filament\n0:58 2 · Lower the temperature\n1:15 3 · Tune retraction\n1:38 4 · Faster travel\n2:02 5 · Wipe & z-hop\n2:24 6 · Check the nozzle\n2:39 Quick cleanup\n2",
-   "views": 14,
-   "likes": 0,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=JZecvYKi3CY",
-   "thumb": "assets/yt/JZecvYKi3CY.webp"
-  },
-  {
-   "id": "5uszb2VlDj8",
-   "title": "The 3D Printer That Prints Itself 🤖 #shorts",
-   "published": "2026-11-24T11:00:06+00:00",
-   "description": "RepRap, started in 2005 by Adrian Bowyer at the University of Bath, was designed to print many of its own parts, and it's why cheap home 3D printers exist.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #opensource #history",
-   "views": 284,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/5uszb2VlDj8",
-   "thumb": "assets/yt/5uszb2VlDj8.webp"
   }
  ]
 }
