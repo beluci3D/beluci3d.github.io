@@ -1,20 +1,53 @@
 {
- "updatedAt": "2026-11-29T07:30:18.534Z",
+ "updatedAt": "2026-11-29T17:53:51.555Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
   "title": "Beluci ",
   "url": "https://www.youtube.com/@Belutschy",
-  "subscribers": "117",
-  "videoCount": "102"
+  "subscribers": "120",
+  "videoCount": "105"
  },
  "videos": [
+  {
+   "id": "4frAE9Y_ODQ",
+   "title": "This Setting Makes 3D Prints Glass-Smooth ✨ #shorts",
+   "published": "2026-11-29T17:00:31+00:00",
+   "description": "Ironing: after the top layer, the hot nozzle passes over it again with a tiny bit of plastic. Perfect for flat tops like name tags and signs.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #3dprintingtips",
+   "views": 65,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/4frAE9Y_ODQ",
+   "thumb": "assets/yt/4frAE9Y_ODQ.webp"
+  },
+  {
+   "id": "urhnqafAVxc",
+   "title": "Smart LED Lights for $5 with ESP32 & WLED (No Code!)",
+   "published": "2026-11-29T15:00:07+00:00",
+   "description": "Turn a $5 ESP32 and a WS2812B LED strip into smart lights with 100+ effects, app control and music sync, without writing code. Wiring, power supply and project ideas.\n\nChapters:\n0:00 Intro\n0:16 Addressable LEDs\n0:41 WLED\n1:02 Wiring\n1:29 Power supply\n2:03 What WLED can do\n2:24 Project ideas\n2:39 Shopping list\n2:54 Segments & presets\n3:15 Safety tips\n3:40 Outro\n\nSources: WLED project (kno.wled.ge);",
+   "views": 1,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=urhnqafAVxc",
+   "thumb": "assets/yt/urhnqafAVxc.webp"
+  },
+  {
+   "id": "3ASzLP7yGAM",
+   "title": "Your 3D Prints Are Mostly Air 🫧 #shorts",
+   "published": "2026-11-29T11:00:16+00:00",
+   "description": "Slicers print solid walls and a light infill inside, often 15-20%. And adding walls usually makes parts stronger than adding infill.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #infill #3dprintingtips",
+   "views": 387,
+   "likes": 1,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/3ASzLP7yGAM",
+   "thumb": "assets/yt/3ASzLP7yGAM.webp"
+  },
   {
    "id": "GPGu5c-cHuY",
    "title": "Scammers Steal Crypto by Sending You Money 🚨 #shorts",
    "published": "2026-11-28T17:00:39+00:00",
    "description": "Address poisoning: scammers send a tiny transaction from a lookalike address so it appears in your history. Always check the whole address. Not financial advice.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #crypto #scam #staysafe",
-   "views": 1,
+   "views": 4,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/GPGu5c-cHuY",
@@ -25,7 +58,7 @@
    "title": "10 Useful Things to 3D Print (That You'll Actually Use)",
    "published": "2026-11-28T15:00:21+00:00",
    "description": "Bought a 3D printer and don't know what to print? Here are 10 genuinely useful prints for your desk, home, kitchen and electronics, plus where to find the best free models.\n\nChapters:\n0:00 Intro\n0:15 1–3 · Desk & cables\n0:36 4–6 · Organizing\n1:03 7–8 · Kitchen & home\n1:21 9–10 · Electronics\n1:42 Where to find models\n1:56 Measure first\n2:13 Recap\n2:23 Design your own\n2:46 Pick the right material\n3:",
-   "views": 4,
+   "views": 33,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=YB5XNu1DhHQ",
@@ -47,7 +80,7 @@
    "title": "There's a Maker Chip in Your Smart Plug 🔌 #shorts",
    "published": "2026-11-27T17:00:36+00:00",
    "description": "Many budget smart plugs and bulbs used Espressif chips like the ESP8266, which is why makers can run open source firmware like Tasmota or ESPHome. Never open devices while plugged in.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #smarthome #esp32 #tasmota",
-   "views": 38,
+   "views": 56,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/EB2USt3EbpM",
@@ -69,7 +102,7 @@
    "title": "Your ESP32 Can Feel Touch (No Sensor!) ✋ #shorts",
    "published": "2026-11-27T11:00:17+00:00",
    "description": "The original ESP32 has 10 capacitive touch pins. A wire, coin or aluminum foil becomes a touch button with one line of code.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #esp32 #arduino #diy",
-   "views": 89,
+   "views": 96,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/vdeaNjgilZg",
@@ -91,7 +124,7 @@
    "title": "5 Calibration Tests That Fix Most 3D Prints",
    "published": "2026-11-26T15:00:33+00:00",
    "description": "Most bad prints are a calibration problem. Do these 5 tests in the right order: temperature tower, flow rate, pressure advance, retraction and dimensions.\n\nChapters:\n0:00 Intro\n0:14 The right order\n0:35 1 · Temperature tower\n0:56 2 · Flow rate\n1:19 3 · Pressure advance\n1:44 4 · Retraction test\n1:58 5 · Check dimensions\n2:20 Final check\n2:32 Recap\n2:58 Check the mechanics first\n3:19 Save your profi",
-   "views": 39,
+   "views": 42,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=GiSHh4lQkU8",
@@ -107,39 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/F4UDOGcg8sA",
    "thumb": "assets/yt/F4UDOGcg8sA.webp"
-  },
-  {
-   "id": "_uJ7Q98tOaI",
-   "title": "Millions of Bitcoin Are Lost Forever 💀 #shorts",
-   "published": "2026-11-25T17:00:03+00:00",
-   "description": "Chainalysis estimated around 3.7 million BTC may be lost: forgotten passwords, thrown away drives and lost seed phrases. Back up yours. Not financial advice.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto #seedphrase",
-   "views": 4,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/_uJ7Q98tOaI",
-   "thumb": "assets/yt/_uJ7Q98tOaI.webp"
-  },
-  {
-   "id": "mxfvvKKlHYE",
-   "title": "First Layer Won't Stick? 7 Fixes for Bed Adhesion",
-   "published": "2026-11-25T15:00:21+00:00",
-   "description": "Prints letting go of the bed? These 7 fixes solve bed adhesion problems in almost every case: cleaning, z-offset, bed temperature, first layer speed, brim, build surface and drafts.\n\nChapters:\n0:00 Intro\n0:14 1 · Clean the bed\n0:37 2 · Level & z-offset\n0:58 3 · Bed temperature\n1:14 4 · Slow first layer\n1:33 5 · Brim & mouse ears\n1:53 6 · Build surface\n2:24 7 · No drafts\n2:41 Checklist\n2:52 Warping",
-   "views": 19,
-   "likes": 1,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=mxfvvKKlHYE",
-   "thumb": "assets/yt/mxfvvKKlHYE.webp"
-  },
-  {
-   "id": "4LxNpFRUHto",
-   "title": "Satoshi's 1.1 Million Bitcoin Have Never Moved #shorts",
-   "published": "2026-11-25T11:00:35+00:00",
-   "description": "Researcher Sergio Lerner found a pattern in the earliest blocks suggesting one miner, widely believed to be Satoshi, mined ~1.1 million BTC. They have never moved. Not financial advice.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #satoshi #crypto",
-   "views": 29,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/4LxNpFRUHto",
-   "thumb": "assets/yt/4LxNpFRUHto.webp"
   }
  ]
 }
