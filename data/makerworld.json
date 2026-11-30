@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T17:53:50.839Z",
+ "updatedAt": "2026-11-30T00:19:51.869Z",
  "profile": {
   "uid": "3937368763",
   "handle": "beluci",
@@ -10,9 +10,9 @@
  },
  "totals": {
   "models": 8,
-  "downloads": 354,
+  "downloads": 355,
   "likes": 86,
-  "prints": 214
+  "prints": 215
  },
  "models": [
   {
@@ -71,9 +71,9 @@
    "url": "https://makerworld.com/en/models/2587766-universal-drill-dust-collector-wall-protector",
    "cover": "https://makerworld.bblmw.com/makerworld/model/USdaa35cc7e0460d/design/9fddebd1809075dd.png",
    "likes": 2,
-   "downloads": 5,
-   "prints": 8,
-   "collects": 3,
+   "downloads": 6,
+   "prints": 9,
+   "collects": 4,
    "comments": 0,
    "boosts": 0,
    "created": "2026-03-29T10:58:57Z",
