@@ -1,20 +1,53 @@
 {
- "updatedAt": "2026-12-02T02:35:40.597Z",
+ "updatedAt": "2026-12-03T02:21:49.841Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
   "title": "Beluci ",
   "url": "https://www.youtube.com/@Belutschy",
-  "subscribers": "151",
-  "videoCount": "111"
+  "subscribers": "157",
+  "videoCount": "114"
  },
  "videos": [
+  {
+   "id": "-Z4JpgOGmKA",
+   "title": "This Screen Works With the Power Off 🔌 #shorts",
+   "published": "2026-12-02T17:00:06+00:00",
+   "description": "E-paper keeps its image without power and only uses energy when it changes. That's why an ESP32 weather display can run for months on one battery.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #esp32 #epaper #maker",
+   "views": 72,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/-Z4JpgOGmKA",
+   "thumb": "assets/yt/-Z4JpgOGmKA.webp"
+  },
+  {
+   "id": "Za4wOPESWA0",
+   "title": "Build Your Own Smart Home with ESP32, ESPHome & Home Assistant",
+   "published": "2026-12-02T15:00:06+00:00",
+   "description": "Smart home sensors for a few dollars each, with no cloud and no subscription. How Home Assistant and ESPHome turn an ESP32 into a smart device, plus project and automation ideas.\n\nChapters:\n0:00 Intro\n0:17 Home Assistant\n0:37 ESPHome\n1:01 How it works\n1:19 Project ideas\n1:35 Automations\n1:55 Why DIY?\n2:12 What you need\n2:22 Dashboards\n2:39 Beginner tips\n3:05 Updates over WiFi\n3:27 Outro\n\nSources: ",
+   "views": 24,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=Za4wOPESWA0",
+   "thumb": "assets/yt/Za4wOPESWA0.webp"
+  },
+  {
+   "id": "dopjNO-z0Z0",
+   "title": "The First Computer Bug Was a Real Bug 🐛 #shorts",
+   "published": "2026-12-02T11:00:30+00:00",
+   "description": "In September 1947 engineers on the Harvard Mark II found a moth in a relay and taped it into the logbook: “First actual case of bug being found.”\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #tech #history #computers",
+   "views": 173,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/dopjNO-z0Z0",
+   "thumb": "assets/yt/dopjNO-z0Z0.webp"
+  },
   {
    "id": "rW4rV1BRUqo",
    "title": "If Your 3D Printer Pops, Your Filament Is Wet 💧 #shorts",
    "published": "2026-12-01T17:00:12+00:00",
    "description": "Filament absorbs moisture, especially PETG, TPU and nylon. In the hot nozzle it turns to steam: popping, stringing and weak parts. Dry it and store it dry.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #filament",
-   "views": 10,
+   "views": 38,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/rW4rV1BRUqo",
@@ -25,7 +58,7 @@
    "title": "Which Display for ESP32? OLED vs LCD vs TFT vs E-Paper",
    "published": "2026-12-01T15:00:27+00:00",
    "description": "Adding a screen makes any project look finished. I compare the 4 most popular displays for ESP32 and Arduino: OLED, character LCD, color TFT and e-paper, and which one to buy.\n\nChapters:\n0:00 Intro\n0:14 1 · OLED\n0:43 2 · Character LCD\n1:03 3 · Color TFT\n1:34 4 · E-paper\n2:00 Comparison\n2:15 Which to buy\n2:34 Libraries\n3:00 Power tips\n3:22 Project ideas\n3:35 Outro\n\nSources: Display controller datas",
-   "views": 14,
+   "views": 34,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=LaAkZsWVJRs",
@@ -36,7 +69,7 @@
    "title": "Your 3D Printer Can Print in Mid-Air 🤯 #shorts",
    "published": "2026-12-01T11:00:36+00:00",
    "description": "Bridging: the printer stretches a strand of plastic across a gap and cools it instantly. With good settings, several centimeters are possible.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #3dprintingtips",
-   "views": 815,
+   "views": 819,
    "likes": 2,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/BxbrFWmAycY",
@@ -47,7 +80,7 @@
    "title": "This Rocket Was 85% 3D Printed 🚀 #shorts",
    "published": "2026-11-30T17:00:03+00:00",
    "description": "Relativity Space's Terran 1 was about 85% 3D printed by mass. It launched in March 2023 and passed max-Q and stage separation, but didn't reach orbit.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #space #rocket",
-   "views": 6,
+   "views": 8,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/wSDhz-Bn0Lw",
@@ -58,7 +91,7 @@
    "title": "8 Sensors Every Arduino & ESP32 Beginner Should Know",
    "published": "2026-11-30T15:00:37+00:00",
    "description": "Temperature, humidity, motion, distance, light, tilt, soil moisture and CO2: 8 cheap sensors every maker should know, what they measure and a project idea for each one.\n\nChapters:\n0:00 Intro\n0:14 1–2 · Temperature & humidity\n0:38 3 · Motion (PIR)\n0:58 4 · Distance (ultrasonic)\n1:22 5 · Light\n1:39 6 · Motion & tilt (IMU)\n2:02 7 · Soil moisture\n2:18 8 · Air quality (CO2)\n2:41 Recap\n2:53 How sensors ",
-   "views": 15,
+   "views": 17,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=lmkr_EclMHQ",
@@ -69,8 +102,8 @@
    "title": "The 45° Rule Every 3D Printer User Should Know 📐 #shorts",
    "published": "2026-11-30T11:00:36+00:00",
    "description": "Overhangs up to about 45° print without supports, because each layer rests about half on the layer below. Design with chamfers and save supports.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #3dprintingtips",
-   "views": 408,
-   "likes": 3,
+   "views": 605,
+   "likes": 5,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/x3YoFunpsGA",
    "thumb": "assets/yt/x3YoFunpsGA.webp"
@@ -80,7 +113,7 @@
    "title": "This Setting Makes 3D Prints Glass-Smooth ✨ #shorts",
    "published": "2026-11-29T17:00:31+00:00",
    "description": "Ironing: after the top layer, the hot nozzle passes over it again with a tiny bit of plastic. Perfect for flat tops like name tags and signs.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #3dprintingtips",
-   "views": 978,
+   "views": 984,
    "likes": 6,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/4frAE9Y_ODQ",
@@ -91,7 +124,7 @@
    "title": "Smart LED Lights for $5 with ESP32 & WLED (No Code!)",
    "published": "2026-11-29T15:00:07+00:00",
    "description": "Turn a $5 ESP32 and a WS2812B LED strip into smart lights with 100+ effects, app control and music sync, without writing code. Wiring, power supply and project ideas.\n\nChapters:\n0:00 Intro\n0:16 Addressable LEDs\n0:41 WLED\n1:02 Wiring\n1:29 Power supply\n2:03 What WLED can do\n2:24 Project ideas\n2:39 Shopping list\n2:54 Segments & presets\n3:15 Safety tips\n3:40 Outro\n\nSources: WLED project (kno.wled.ge);",
-   "views": 77,
+   "views": 90,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=urhnqafAVxc",
@@ -107,39 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/3ASzLP7yGAM",
    "thumb": "assets/yt/3ASzLP7yGAM.webp"
-  },
-  {
-   "id": "GPGu5c-cHuY",
-   "title": "Scammers Steal Crypto by Sending You Money 🚨 #shorts",
-   "published": "2026-11-28T17:00:39+00:00",
-   "description": "Address poisoning: scammers send a tiny transaction from a lookalike address so it appears in your history. Always check the whole address. Not financial advice.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #crypto #scam #staysafe",
-   "views": 12,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/GPGu5c-cHuY",
-   "thumb": "assets/yt/GPGu5c-cHuY.webp"
-  },
-  {
-   "id": "YB5XNu1DhHQ",
-   "title": "10 Useful Things to 3D Print (That You'll Actually Use)",
-   "published": "2026-11-28T15:00:21+00:00",
-   "description": "Bought a 3D printer and don't know what to print? Here are 10 genuinely useful prints for your desk, home, kitchen and electronics, plus where to find the best free models.\n\nChapters:\n0:00 Intro\n0:15 1–3 · Desk & cables\n0:36 4–6 · Organizing\n1:03 7–8 · Kitchen & home\n1:21 9–10 · Electronics\n1:42 Where to find models\n1:56 Measure first\n2:13 Recap\n2:23 Design your own\n2:46 Pick the right material\n3:",
-   "views": 293,
-   "likes": 3,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=YB5XNu1DhHQ",
-   "thumb": "assets/yt/YB5XNu1DhHQ.webp"
-  },
-  {
-   "id": "dnM1B4_3lFI",
-   "title": "A Computer Smaller Than a Grain of Rice 🔬 #shorts",
-   "published": "2026-11-28T11:00:36+00:00",
-   "description": "In 2018 the University of Michigan built a computer just 0.3 mm on each side, with a processor, memory and temperature sensor, powered by light.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #tech #computer #science",
-   "views": 70,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/dnM1B4_3lFI",
-   "thumb": "assets/yt/dnM1B4_3lFI.webp"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T02:35:40.144Z",
+ "updatedAt": "2026-12-03T02:21:49.530Z",
  "profile": {
   "uid": "3937368763",
   "handle": "beluci",
@@ -10,9 +10,9 @@
  },
  "totals": {
   "models": 8,
-  "downloads": 355,
-  "likes": 86,
-  "prints": 215
+  "downloads": 357,
+  "likes": 87,
+  "prints": 217
  },
  "models": [
   {
@@ -45,10 +45,10 @@
    "title": "Custom Shim & Spacer Plate – Fully Parametric",
    "url": "https://makerworld.com/en/models/3035529-custom-shim-spacer-plate-fully-parametric",
    "cover": "https://makerworld.bblmw.com/makerworld/model/USce147a5b0893e5/design/49ac18706f9891e5.png",
-   "likes": 6,
-   "downloads": 34,
-   "prints": 29,
-   "collects": 28,
+   "likes": 7,
+   "downloads": 36,
+   "prints": 31,
+   "collects": 30,
    "comments": 1,
    "boosts": 0,
    "created": "2026-07-10T17:10:56Z",
