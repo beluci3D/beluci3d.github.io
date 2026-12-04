@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T04:20:03.425Z",
+ "updatedAt": "2026-12-04T14:53:27.663Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,11 +10,22 @@
  },
  "videos": [
   {
+   "id": "gLHvW-oZX9c",
+   "title": "A Particle From Space Changed an Election 🌌 #shorts",
+   "published": "2026-12-04T11:00:21+00:00",
+   "description": "In 2003 a Belgian electronic vote gave a candidate 4,096 extra votes, exactly 2^12. A cosmic-ray bit flip was the most likely cause. That's why servers use ECC memory.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #tech #science #computers",
+   "views": 3,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/gLHvW-oZX9c",
+   "thumb": "assets/yt/gLHvW-oZX9c.webp"
+  },
+  {
    "id": "nBrLObFM_Lo",
    "title": "Why Your Watch Crystal Vibrates 32,768 Times a Second ⌚ #shorts",
    "published": "2026-12-03T17:00:09+00:00",
    "description": "32,768 = 2^15. Halve the frequency 15 times and you get exactly one pulse per second. Many microcontroller boards use the same 32 kHz crystal.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #tech #electronics #science",
-   "views": 28,
+   "views": 33,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/nBrLObFM_Lo",
@@ -25,7 +36,7 @@
    "title": "Hot Wallet vs Cold Wallet: How to Keep Your Crypto Safe",
    "published": "2026-12-03T15:00:36+00:00",
    "description": "Your crypto isn't stored in your wallet. Exchanges, hot wallets and hardware wallets explained, plus how to protect your seed phrase. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 What a wallet really is\n0:39 1 · Exchange\n1:01 2 · Hot wallet\n1:19 3 · Cold wallet\n1:47 Comparison\n2:01 Protect your seed phrase\n2:23 A simple setup\n2:37 Backups & inheritance\n2:58 Buying a hardware wallet\n3:21 Which ",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=0aZ9JH5XNGY",
@@ -91,7 +102,7 @@
    "title": "Which Display for ESP32? OLED vs LCD vs TFT vs E-Paper",
    "published": "2026-12-01T15:00:27+00:00",
    "description": "Adding a screen makes any project look finished. I compare the 4 most popular displays for ESP32 and Arduino: OLED, character LCD, color TFT and e-paper, and which one to buy.\n\nChapters:\n0:00 Intro\n0:14 1 · OLED\n0:43 2 · Character LCD\n1:03 3 · Color TFT\n1:34 4 · E-paper\n2:00 Comparison\n2:15 Which to buy\n2:34 Libraries\n3:00 Power tips\n3:22 Project ideas\n3:35 Outro\n\nSources: Display controller datas",
-   "views": 41,
+   "views": 42,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=LaAkZsWVJRs",
@@ -102,7 +113,7 @@
    "title": "Your 3D Printer Can Print in Mid-Air 🤯 #shorts",
    "published": "2026-12-01T11:00:36+00:00",
    "description": "Bridging: the printer stretches a strand of plastic across a gap and cools it instantly. With good settings, several centimeters are possible.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #3dprintingtips",
-   "views": 826,
+   "views": 830,
    "likes": 2,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/BxbrFWmAycY",
@@ -124,22 +135,11 @@
    "title": "8 Sensors Every Arduino & ESP32 Beginner Should Know",
    "published": "2026-11-30T15:00:37+00:00",
    "description": "Temperature, humidity, motion, distance, light, tilt, soil moisture and CO2: 8 cheap sensors every maker should know, what they measure and a project idea for each one.\n\nChapters:\n0:00 Intro\n0:14 1–2 · Temperature & humidity\n0:38 3 · Motion (PIR)\n0:58 4 · Distance (ultrasonic)\n1:22 5 · Light\n1:39 6 · Motion & tilt (IMU)\n2:02 7 · Soil moisture\n2:18 8 · Air quality (CO2)\n2:41 Recap\n2:53 How sensors ",
-   "views": 24,
+   "views": 22,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=lmkr_EclMHQ",
    "thumb": "assets/yt/lmkr_EclMHQ.webp"
-  },
-  {
-   "id": "x3YoFunpsGA",
-   "title": "The 45° Rule Every 3D Printer User Should Know 📐 #shorts",
-   "published": "2026-11-30T11:00:36+00:00",
-   "description": "Overhangs up to about 45° print without supports, because each layer rests about half on the layer below. Design with chamfers and save supports.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #3dprintingtips",
-   "views": 607,
-   "likes": 5,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/x3YoFunpsGA",
-   "thumb": "assets/yt/x3YoFunpsGA.webp"
   }
  ]
 }
