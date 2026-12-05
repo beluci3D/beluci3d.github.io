@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T07:49:49.526Z",
+ "updatedAt": "2026-12-05T18:01:55.228Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,11 +10,44 @@
  },
  "videos": [
   {
+   "id": "odRlbQviXoA",
+   "title": "Bitcoin Miners Guess a Sextillion Times per Second 🤯 #shorts",
+   "published": "2026-12-05T17:00:11+00:00",
+   "description": "Miners change the nonce and hash again and again, around a zettahash per second network-wide. The difficulty keeps blocks at about 10 minutes.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #mining #crypto",
+   "views": 0,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/odRlbQviXoA",
+   "thumb": "assets/yt/odRlbQviXoA.webp"
+  },
+  {
+   "id": "Ii_aTlWe9qw",
+   "title": "Bitcoin Lightning Network Explained Simply",
+   "published": "2026-12-05T15:00:30+00:00",
+   "description": "How can you buy a coffee with bitcoin? The Lightning Network uses payment channels for payments in seconds with tiny fees. How it works, pros, trade-offs and when to use it. Not financial advice.\n\nChapters:\n0:00 Intro\n0:17 The problem\n0:34 Payment channels\n0:57 The network\n1:19 Why it's great\n1:35 The trade-offs\n1:54 On-chain vs Lightning\n2:05 Bonus · ESP32\n2:20 How to try it\n2:44 Where it's used\n",
+   "views": 0,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=Ii_aTlWe9qw",
+   "thumb": "assets/yt/Ii_aTlWe9qw.webp"
+  },
+  {
+   "id": "oV5WuhTDWvM",
+   "title": "You Don't Need to Buy a Whole Bitcoin #shorts",
+   "published": "2026-12-05T11:00:04+00:00",
+   "description": "One bitcoin = 100,000,000 satoshis (sats). You can buy small amounts, and Lightning prices are often shown in sats. Not financial advice.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto #sats",
+   "views": 20,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/oV5WuhTDWvM",
+   "thumb": "assets/yt/oV5WuhTDWvM.webp"
+  },
+  {
    "id": "qffV8tHRqC0",
    "title": "Change One Letter, Change Everything 🔐 #shorts",
    "published": "2026-12-04T17:00:26+00:00",
    "description": "SHA-256 turns any data into a 64-character fingerprint. Change one letter and the result changes completely: the avalanche effect that protects every bitcoin block.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto #cryptography",
-   "views": 9,
+   "views": 13,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/qffV8tHRqC0",
@@ -36,8 +69,8 @@
    "title": "A Particle From Space Changed an Election 🌌 #shorts",
    "published": "2026-12-04T11:00:21+00:00",
    "description": "In 2003 a Belgian electronic vote gave a candidate 4,096 extra votes, exactly 2^12. A cosmic-ray bit flip was the most likely cause. That's why servers use ECC memory.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #tech #science #computers",
-   "views": 12,
-   "likes": 0,
+   "views": 14,
+   "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/gLHvW-oZX9c",
    "thumb": "assets/yt/gLHvW-oZX9c.webp"
@@ -47,7 +80,7 @@
    "title": "Why Your Watch Crystal Vibrates 32,768 Times a Second ⌚ #shorts",
    "published": "2026-12-03T17:00:09+00:00",
    "description": "32,768 = 2^15. Halve the frequency 15 times and you get exactly one pulse per second. Many microcontroller boards use the same 32 kHz crystal.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #tech #electronics #science",
-   "views": 42,
+   "views": 44,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/nBrLObFM_Lo",
@@ -58,7 +91,7 @@
    "title": "Hot Wallet vs Cold Wallet: How to Keep Your Crypto Safe",
    "published": "2026-12-03T15:00:36+00:00",
    "description": "Your crypto isn't stored in your wallet. Exchanges, hot wallets and hardware wallets explained, plus how to protect your seed phrase. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 What a wallet really is\n0:39 1 · Exchange\n1:01 2 · Hot wallet\n1:19 3 · Cold wallet\n1:47 Comparison\n2:01 Protect your seed phrase\n2:23 A simple setup\n2:37 Backups & inheritance\n2:58 Buying a hardware wallet\n3:21 Which ",
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=0aZ9JH5XNGY",
@@ -69,7 +102,7 @@
    "title": "Your Dimmed LED Is Actually Blinking 👀 #shorts",
    "published": "2026-12-03T11:00:25+00:00",
    "description": "PWM switches an LED fully on and off thousands of times per second. Your eyes see the average. analogWrite(LED, 128) ≈ 50% brightness.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #arduino #esp32 #electronics",
-   "views": 106,
+   "views": 111,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/QfcLciRfUxY",
@@ -80,7 +113,7 @@
    "title": "This Screen Works With the Power Off 🔌 #shorts",
    "published": "2026-12-02T17:00:06+00:00",
    "description": "E-paper keeps its image without power and only uses energy when it changes. That's why an ESP32 weather display can run for months on one battery.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #esp32 #epaper #maker",
-   "views": 76,
+   "views": 77,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/-Z4JpgOGmKA",
@@ -91,7 +124,7 @@
    "title": "Build Your Own Smart Home with ESP32, ESPHome & Home Assistant",
    "published": "2026-12-02T15:00:06+00:00",
    "description": "Smart home sensors for a few dollars each, with no cloud and no subscription. How Home Assistant and ESPHome turn an ESP32 into a smart device, plus project and automation ideas.\n\nChapters:\n0:00 Intro\n0:17 Home Assistant\n0:37 ESPHome\n1:01 How it works\n1:19 Project ideas\n1:35 Automations\n1:55 Why DIY?\n2:12 What you need\n2:22 Dashboards\n2:39 Beginner tips\n3:05 Updates over WiFi\n3:27 Outro\n\nSources: ",
-   "views": 192,
+   "views": 226,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=Za4wOPESWA0",
@@ -107,39 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/dopjNO-z0Z0",
    "thumb": "assets/yt/dopjNO-z0Z0.webp"
-  },
-  {
-   "id": "rW4rV1BRUqo",
-   "title": "If Your 3D Printer Pops, Your Filament Is Wet 💧 #shorts",
-   "published": "2026-12-01T17:00:12+00:00",
-   "description": "Filament absorbs moisture, especially PETG, TPU and nylon. In the hot nozzle it turns to steam: popping, stringing and weak parts. Dry it and store it dry.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #filament",
-   "views": 48,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/rW4rV1BRUqo",
-   "thumb": "assets/yt/rW4rV1BRUqo.webp"
-  },
-  {
-   "id": "LaAkZsWVJRs",
-   "title": "Which Display for ESP32? OLED vs LCD vs TFT vs E-Paper",
-   "published": "2026-12-01T15:00:27+00:00",
-   "description": "Adding a screen makes any project look finished. I compare the 4 most popular displays for ESP32 and Arduino: OLED, character LCD, color TFT and e-paper, and which one to buy.\n\nChapters:\n0:00 Intro\n0:14 1 · OLED\n0:43 2 · Character LCD\n1:03 3 · Color TFT\n1:34 4 · E-paper\n2:00 Comparison\n2:15 Which to buy\n2:34 Libraries\n3:00 Power tips\n3:22 Project ideas\n3:35 Outro\n\nSources: Display controller datas",
-   "views": 44,
-   "likes": 0,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=LaAkZsWVJRs",
-   "thumb": "assets/yt/LaAkZsWVJRs.webp"
-  },
-  {
-   "id": "BxbrFWmAycY",
-   "title": "Your 3D Printer Can Print in Mid-Air 🤯 #shorts",
-   "published": "2026-12-01T11:00:36+00:00",
-   "description": "Bridging: the printer stretches a strand of plastic across a gap and cools it instantly. With good settings, several centimeters are possible.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #3dprintingtips",
-   "views": 831,
-   "likes": 2,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/BxbrFWmAycY",
-   "thumb": "assets/yt/BxbrFWmAycY.webp"
   }
  ]
 }
