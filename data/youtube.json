@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T07:37:18.338Z",
+ "updatedAt": "2026-12-06T17:54:18.753Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,11 +10,44 @@
  },
  "videos": [
   {
+   "id": "uO7ZXmulljc",
+   "title": "All of Bitcoin Fits on One Hard Drive 💾 #shorts",
+   "published": "2026-12-06T17:00:38+00:00",
+   "description": "Every bitcoin transaction since 2009, over 600 GB, stored by thousands of full nodes, some running on a Raspberry Pi with an SSD.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto #raspberrypi",
+   "views": 0,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/uO7ZXmulljc",
+   "thumb": "assets/yt/uO7ZXmulljc.webp"
+  },
+  {
+   "id": "hIjprmcsBHY",
+   "title": "7 Crypto Scams and How to Spot Them",
+   "published": "2026-12-06T15:00:05+00:00",
+   "description": "Billions are lost to crypto scams every year. Fake support, giveaways, pig butchering, phishing, address poisoning, fake airdrops and guaranteed returns, and 3 rules that protect you.\n\nChapters:\n0:00 Intro\n0:16 1 · Fake support\n0:40 2 · Giveaways\n0:54 3 · Pig butchering\n1:19 4 · Phishing sites\n1:37 5 · Address poisoning\n1:59 6 · Fake airdrops & tokens\n2:15 7 · Guaranteed returns\n2:31 3 rules that ",
+   "views": 0,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=hIjprmcsBHY",
+   "thumb": "assets/yt/hIjprmcsBHY.webp"
+  },
+  {
+   "id": "WBvWkVV3vlY",
+   "title": "Your Bitcoin Key Is Just a (Huge) Number 🔑 #shorts",
+   "published": "2026-12-06T11:00:34+00:00",
+   "description": "There are about 2^256 possible private keys, a 78-digit number, close to the number of atoms in the observable universe. Guessing is hopeless; protect your seed phrase.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto #security",
+   "views": 9,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/WBvWkVV3vlY",
+   "thumb": "assets/yt/WBvWkVV3vlY.webp"
+  },
+  {
    "id": "odRlbQviXoA",
    "title": "Bitcoin Miners Guess a Sextillion Times per Second 🤯 #shorts",
    "published": "2026-12-05T17:00:11+00:00",
    "description": "Miners change the nonce and hash again and again, around a zettahash per second network-wide. The difficulty keeps blocks at about 10 minutes.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #mining #crypto",
-   "views": 28,
+   "views": 31,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/odRlbQviXoA",
@@ -25,7 +58,7 @@
    "title": "Bitcoin Lightning Network Explained Simply",
    "published": "2026-12-05T15:00:30+00:00",
    "description": "How can you buy a coffee with bitcoin? The Lightning Network uses payment channels for payments in seconds with tiny fees. How it works, pros, trade-offs and when to use it. Not financial advice.\n\nChapters:\n0:00 Intro\n0:17 The problem\n0:34 Payment channels\n0:57 The network\n1:19 Why it's great\n1:35 The trade-offs\n1:54 On-chain vs Lightning\n2:05 Bonus · ESP32\n2:20 How to try it\n2:44 Where it's used\n",
-   "views": 2,
+   "views": 13,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=Ii_aTlWe9qw",
@@ -36,7 +69,7 @@
    "title": "You Don't Need to Buy a Whole Bitcoin #shorts",
    "published": "2026-12-05T11:00:04+00:00",
    "description": "One bitcoin = 100,000,000 satoshis (sats). You can buy small amounts, and Lightning prices are often shown in sats. Not financial advice.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto #sats",
-   "views": 25,
+   "views": 26,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/oV5WuhTDWvM",
@@ -47,7 +80,7 @@
    "title": "Change One Letter, Change Everything 🔐 #shorts",
    "published": "2026-12-04T17:00:26+00:00",
    "description": "SHA-256 turns any data into a 64-character fingerprint. Change one letter and the result changes completely: the avalanche effect that protects every bitcoin block.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto #cryptography",
-   "views": 13,
+   "views": 16,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/qffV8tHRqC0",
@@ -58,7 +91,7 @@
    "title": "Bitcoin Halving Explained: What Happens Every 4 Years?",
    "published": "2026-12-04T15:00:31+00:00",
    "description": "Every 210,000 blocks the bitcoin block reward is cut in half. How the halving works, its history from 50 to 3.125 BTC, the 21 million cap and what it means for miners. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 The block reward\n0:34 The rule\n0:50 History\n1:17 21 million\n1:33 What it means for miners\n1:53 And the price?\n2:12 Recap\n2:24 Why halving exists\n2:46 Why ~4 years?\n3:07 The last bitco",
-   "views": 6,
+   "views": 8,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=LrLJOAGqtGw",
@@ -91,7 +124,7 @@
    "title": "Hot Wallet vs Cold Wallet: How to Keep Your Crypto Safe",
    "published": "2026-12-03T15:00:36+00:00",
    "description": "Your crypto isn't stored in your wallet. Exchanges, hot wallets and hardware wallets explained, plus how to protect your seed phrase. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 What a wallet really is\n0:39 1 · Exchange\n1:01 2 · Hot wallet\n1:19 3 · Cold wallet\n1:47 Comparison\n2:01 Protect your seed phrase\n2:23 A simple setup\n2:37 Backups & inheritance\n2:58 Buying a hardware wallet\n3:21 Which ",
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=0aZ9JH5XNGY",
@@ -107,39 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/QfcLciRfUxY",
    "thumb": "assets/yt/QfcLciRfUxY.webp"
-  },
-  {
-   "id": "-Z4JpgOGmKA",
-   "title": "This Screen Works With the Power Off 🔌 #shorts",
-   "published": "2026-12-02T17:00:06+00:00",
-   "description": "E-paper keeps its image without power and only uses energy when it changes. That's why an ESP32 weather display can run for months on one battery.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #esp32 #epaper #maker",
-   "views": 72,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/-Z4JpgOGmKA",
-   "thumb": "assets/yt/-Z4JpgOGmKA.webp"
-  },
-  {
-   "id": "Za4wOPESWA0",
-   "title": "Build Your Own Smart Home with ESP32, ESPHome & Home Assistant",
-   "published": "2026-12-02T15:00:06+00:00",
-   "description": "Smart home sensors for a few dollars each, with no cloud and no subscription. How Home Assistant and ESPHome turn an ESP32 into a smart device, plus project and automation ideas.\n\nChapters:\n0:00 Intro\n0:17 Home Assistant\n0:37 ESPHome\n1:01 How it works\n1:19 Project ideas\n1:35 Automations\n1:55 Why DIY?\n2:12 What you need\n2:22 Dashboards\n2:39 Beginner tips\n3:05 Updates over WiFi\n3:27 Outro\n\nSources: ",
-   "views": 254,
-   "likes": 0,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=Za4wOPESWA0",
-   "thumb": "assets/yt/Za4wOPESWA0.webp"
-  },
-  {
-   "id": "dopjNO-z0Z0",
-   "title": "The First Computer Bug Was a Real Bug 🐛 #shorts",
-   "published": "2026-12-02T11:00:30+00:00",
-   "description": "In September 1947 engineers on the Harvard Mark II found a moth in a relay and taped it into the logbook: “First actual case of bug being found.”\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #tech #history #computers",
-   "views": 173,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/dopjNO-z0Z0",
-   "thumb": "assets/yt/dopjNO-z0Z0.webp"
   }
  ]
 }
