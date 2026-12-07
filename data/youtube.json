@@ -1,14 +1,47 @@
 {
- "updatedAt": "2026-12-07T08:31:06.949Z",
+ "updatedAt": "2026-12-07T22:54:17.378Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
   "title": "Beluci ",
   "url": "https://www.youtube.com/@Belutschy",
-  "subscribers": "174",
-  "videoCount": "126"
+  "subscribers": "177",
+  "videoCount": "129"
  },
  "videos": [
+  {
+   "id": "KHLPQ_kz4PQ",
+   "title": "Yes, You Can 3D Print Real Glass 🔥 #shorts",
+   "published": "2026-12-07T17:00:14+00:00",
+   "description": "In 2015 MIT researchers printed molten glass at over 1,000 °C, layer by layer, in a heated chamber.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #science",
+   "views": 50,
+   "likes": 1,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/KHLPQ_kz4PQ",
+   "thumb": "assets/yt/KHLPQ_kz4PQ.webp"
+  },
+  {
+   "id": "_LFWAJQ5McY",
+   "title": "How to 3D Print 2x Faster (Without Ugly Prints)",
+   "published": "2026-12-07T15:00:21+00:00",
+   "description": "Your 3D printer is probably limited by flow, not motors. Volumetric flow, thicker layers, a 0.6 mm nozzle, acceleration and input shaping: how to print faster and keep quality.\n\nChapters:\n0:00 Intro\n0:14 The real limit\n0:37 Do the math\n1:07 Find your max flow\n1:31 Thicker layers\n1:52 Bigger nozzle\n2:15 Acceleration\n2:41 Input shaping\n3:03 Speed where it counts\n3:23 Cooling\n3:44 Cheat sheet\n3:58 Ou",
+   "views": 2,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=_LFWAJQ5McY",
+   "thumb": "assets/yt/_LFWAJQ5McY.webp"
+  },
+  {
+   "id": "cE23kUnE5O4",
+   "title": "You Probably Know Someone Wearing a 3D Print 👂 #shorts",
+   "published": "2026-12-07T11:00:01+00:00",
+   "description": "Most custom in-ear hearing aid shells are 3D printed today: ear scan, digital design, resin print in hours.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #tech",
+   "views": 54,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/cE23kUnE5O4",
+   "thumb": "assets/yt/cE23kUnE5O4.webp"
+  },
   {
    "id": "uO7ZXmulljc",
    "title": "All of Bitcoin Fits on One Hard Drive 💾 #shorts",
@@ -25,7 +58,7 @@
    "title": "7 Crypto Scams and How to Spot Them",
    "published": "2026-12-06T15:00:05+00:00",
    "description": "Billions are lost to crypto scams every year. Fake support, giveaways, pig butchering, phishing, address poisoning, fake airdrops and guaranteed returns, and 3 rules that protect you.\n\nChapters:\n0:00 Intro\n0:16 1 · Fake support\n0:40 2 · Giveaways\n0:54 3 · Pig butchering\n1:19 4 · Phishing sites\n1:37 5 · Address poisoning\n1:59 6 · Fake airdrops & tokens\n2:15 7 · Guaranteed returns\n2:31 3 rules that ",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=hIjprmcsBHY",
@@ -36,7 +69,7 @@
    "title": "Your Bitcoin Key Is Just a (Huge) Number 🔑 #shorts",
    "published": "2026-12-06T11:00:34+00:00",
    "description": "There are about 2^256 possible private keys, a 78-digit number, close to the number of atoms in the observable universe. Guessing is hopeless; protect your seed phrase.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto #security",
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/WBvWkVV3vlY",
@@ -47,7 +80,7 @@
    "title": "Bitcoin Miners Guess a Sextillion Times per Second 🤯 #shorts",
    "published": "2026-12-05T17:00:11+00:00",
    "description": "Miners change the nonce and hash again and again, around a zettahash per second network-wide. The difficulty keeps blocks at about 10 minutes.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #mining #crypto",
-   "views": 37,
+   "views": 41,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/odRlbQviXoA",
@@ -58,7 +91,7 @@
    "title": "Bitcoin Lightning Network Explained Simply",
    "published": "2026-12-05T15:00:30+00:00",
    "description": "How can you buy a coffee with bitcoin? The Lightning Network uses payment channels for payments in seconds with tiny fees. How it works, pros, trade-offs and when to use it. Not financial advice.\n\nChapters:\n0:00 Intro\n0:17 The problem\n0:34 Payment channels\n0:57 The network\n1:19 Why it's great\n1:35 The trade-offs\n1:54 On-chain vs Lightning\n2:05 Bonus · ESP32\n2:20 How to try it\n2:44 Where it's used\n",
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=Ii_aTlWe9qw",
@@ -102,44 +135,11 @@
    "title": "A Particle From Space Changed an Election 🌌 #shorts",
    "published": "2026-12-04T11:00:21+00:00",
    "description": "In 2003 a Belgian electronic vote gave a candidate 4,096 extra votes, exactly 2^12. A cosmic-ray bit flip was the most likely cause. That's why servers use ECC memory.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #tech #science #computers",
-   "views": 22,
+   "views": 23,
    "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/gLHvW-oZX9c",
    "thumb": "assets/yt/gLHvW-oZX9c.webp"
-  },
-  {
-   "id": "nBrLObFM_Lo",
-   "title": "Why Your Watch Crystal Vibrates 32,768 Times a Second ⌚ #shorts",
-   "published": "2026-12-03T17:00:09+00:00",
-   "description": "32,768 = 2^15. Halve the frequency 15 times and you get exactly one pulse per second. Many microcontroller boards use the same 32 kHz crystal.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #tech #electronics #science",
-   "views": 48,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/nBrLObFM_Lo",
-   "thumb": "assets/yt/nBrLObFM_Lo.webp"
-  },
-  {
-   "id": "0aZ9JH5XNGY",
-   "title": "Hot Wallet vs Cold Wallet: How to Keep Your Crypto Safe",
-   "published": "2026-12-03T15:00:36+00:00",
-   "description": "Your crypto isn't stored in your wallet. Exchanges, hot wallets and hardware wallets explained, plus how to protect your seed phrase. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 What a wallet really is\n0:39 1 · Exchange\n1:01 2 · Hot wallet\n1:19 3 · Cold wallet\n1:47 Comparison\n2:01 Protect your seed phrase\n2:23 A simple setup\n2:37 Backups & inheritance\n2:58 Buying a hardware wallet\n3:21 Which ",
-   "views": 12,
-   "likes": 0,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=0aZ9JH5XNGY",
-   "thumb": "assets/yt/0aZ9JH5XNGY.webp"
-  },
-  {
-   "id": "QfcLciRfUxY",
-   "title": "Your Dimmed LED Is Actually Blinking 👀 #shorts",
-   "published": "2026-12-03T11:00:25+00:00",
-   "description": "PWM switches an LED fully on and off thousands of times per second. Your eyes see the average. analogWrite(LED, 128) ≈ 50% brightness.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #arduino #esp32 #electronics",
-   "views": 111,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/QfcLciRfUxY",
-   "thumb": "assets/yt/QfcLciRfUxY.webp"
   }
  ]
 }
