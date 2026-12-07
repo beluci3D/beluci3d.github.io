@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-07T00:16:17.572Z",
+ "updatedAt": "2026-12-07T08:31:06.949Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
   "title": "Beluci ",
   "url": "https://www.youtube.com/@Belutschy",
-  "subscribers": "171",
-  "videoCount": "123"
+  "subscribers": "174",
+  "videoCount": "126"
  },
  "videos": [
   {
@@ -14,7 +14,7 @@
    "title": "All of Bitcoin Fits on One Hard Drive 💾 #shorts",
    "published": "2026-12-06T17:00:38+00:00",
    "description": "Every bitcoin transaction since 2009, over 600 GB, stored by thousands of full nodes, some running on a Raspberry Pi with an SSD.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto #raspberrypi",
-   "views": 12,
+   "views": 13,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/uO7ZXmulljc",
@@ -25,7 +25,7 @@
    "title": "7 Crypto Scams and How to Spot Them",
    "published": "2026-12-06T15:00:05+00:00",
    "description": "Billions are lost to crypto scams every year. Fake support, giveaways, pig butchering, phishing, address poisoning, fake airdrops and guaranteed returns, and 3 rules that protect you.\n\nChapters:\n0:00 Intro\n0:16 1 · Fake support\n0:40 2 · Giveaways\n0:54 3 · Pig butchering\n1:19 4 · Phishing sites\n1:37 5 · Address poisoning\n1:59 6 · Fake airdrops & tokens\n2:15 7 · Guaranteed returns\n2:31 3 rules that ",
-   "views": 0,
+   "views": 5,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=hIjprmcsBHY",
@@ -47,7 +47,7 @@
    "title": "Bitcoin Miners Guess a Sextillion Times per Second 🤯 #shorts",
    "published": "2026-12-05T17:00:11+00:00",
    "description": "Miners change the nonce and hash again and again, around a zettahash per second network-wide. The difficulty keeps blocks at about 10 minutes.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #mining #crypto",
-   "views": 33,
+   "views": 37,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/odRlbQviXoA",
@@ -58,7 +58,7 @@
    "title": "Bitcoin Lightning Network Explained Simply",
    "published": "2026-12-05T15:00:30+00:00",
    "description": "How can you buy a coffee with bitcoin? The Lightning Network uses payment channels for payments in seconds with tiny fees. How it works, pros, trade-offs and when to use it. Not financial advice.\n\nChapters:\n0:00 Intro\n0:17 The problem\n0:34 Payment channels\n0:57 The network\n1:19 Why it's great\n1:35 The trade-offs\n1:54 On-chain vs Lightning\n2:05 Bonus · ESP32\n2:20 How to try it\n2:44 Where it's used\n",
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=Ii_aTlWe9qw",
