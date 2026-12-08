@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T10:57:30.445Z",
+ "updatedAt": "2026-12-08T23:35:32.545Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,12 +10,45 @@
  },
  "videos": [
   {
+   "id": "XL-DgG7LXS4",
+   "title": "Your 3D Printer Can Grow Trees 🌳 #shorts",
+   "published": "2026-12-08T17:00:30+00:00",
+   "description": "Tree supports branch out to hold only what needs support: less plastic, fewer contact points, cleaner surfaces on figures.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #3dprintingtips",
+   "views": 18,
+   "likes": 1,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/XL-DgG7LXS4",
+   "thumb": "assets/yt/XL-DgG7LXS4.webp"
+  },
+  {
+   "id": "EFqV_2Ptayg",
+   "title": "Clogged 3D Printer Nozzle? How to Fix It (and Stop It)",
+   "published": "2026-12-08T15:00:39+00:00",
+   "description": "Clicking extruder, thin lines, nothing coming out? How to recognise a clog, the 5 common causes, the cold pull trick, when to replace the nozzle and how to prevent clogs for good.\n\nChapters:\n0:00 Intro\n0:12 The signs\n0:27 Common causes\n0:40 Heat creep\n1:02 Quick fix\n1:21 Cold pull\n1:47 Replace the nozzle\n2:04 Bowden tube gap\n2:22 Prevent it\n2:45 Special filaments\n3:07 Partial clogs\n3:33 Cheat shee",
+   "views": 8,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=EFqV_2Ptayg",
+   "thumb": "assets/yt/EFqV_2Ptayg.webp"
+  },
+  {
+   "id": "HhJXY9G02Hw",
+   "title": "Houses on the Moon Could Be 3D Printed From Moon Dust 🌕 #shorts",
+   "published": "2026-12-08T11:00:23+00:00",
+   "description": "ESA and architects printed a 1.5-tonne building block from simulated lunar soil. Using local material saves shipping it from Earth.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #space",
+   "views": 58,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/HhJXY9G02Hw",
+   "thumb": "assets/yt/HhJXY9G02Hw.webp"
+  },
+  {
    "id": "KHLPQ_kz4PQ",
    "title": "Yes, You Can 3D Print Real Glass 🔥 #shorts",
    "published": "2026-12-07T17:00:14+00:00",
    "description": "In 2015 MIT researchers printed molten glass at over 1,000 °C, layer by layer, in a heated chamber.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #science",
-   "views": 104,
-   "likes": 0,
+   "views": 184,
+   "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/KHLPQ_kz4PQ",
    "thumb": "assets/yt/KHLPQ_kz4PQ.webp"
@@ -25,7 +58,7 @@
    "title": "How to 3D Print 2x Faster (Without Ugly Prints)",
    "published": "2026-12-07T15:00:21+00:00",
    "description": "Your 3D printer is probably limited by flow, not motors. Volumetric flow, thicker layers, a 0.6 mm nozzle, acceleration and input shaping: how to print faster and keep quality.\n\nChapters:\n0:00 Intro\n0:14 The real limit\n0:37 Do the math\n1:07 Find your max flow\n1:31 Thicker layers\n1:52 Bigger nozzle\n2:15 Acceleration\n2:41 Input shaping\n3:03 Speed where it counts\n3:23 Cooling\n3:44 Cheat sheet\n3:58 Ou",
-   "views": 7,
+   "views": 14,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=_LFWAJQ5McY",
@@ -47,7 +80,7 @@
    "title": "All of Bitcoin Fits on One Hard Drive 💾 #shorts",
    "published": "2026-12-06T17:00:38+00:00",
    "description": "Every bitcoin transaction since 2009, over 600 GB, stored by thousands of full nodes, some running on a Raspberry Pi with an SSD.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto #raspberrypi",
-   "views": 17,
+   "views": 20,
    "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/uO7ZXmulljc",
@@ -69,7 +102,7 @@
    "title": "Your Bitcoin Key Is Just a (Huge) Number 🔑 #shorts",
    "published": "2026-12-06T11:00:34+00:00",
    "description": "There are about 2^256 possible private keys, a 78-digit number, close to the number of atoms in the observable universe. Guessing is hopeless; protect your seed phrase.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto #security",
-   "views": 12,
+   "views": 15,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/WBvWkVV3vlY",
@@ -80,7 +113,7 @@
    "title": "Bitcoin Miners Guess a Sextillion Times per Second 🤯 #shorts",
    "published": "2026-12-05T17:00:11+00:00",
    "description": "Miners change the nonce and hash again and again, around a zettahash per second network-wide. The difficulty keeps blocks at about 10 minutes.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #mining #crypto",
-   "views": 41,
+   "views": 45,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/odRlbQviXoA",
@@ -107,39 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/oV5WuhTDWvM",
    "thumb": "assets/yt/oV5WuhTDWvM.webp"
-  },
-  {
-   "id": "qffV8tHRqC0",
-   "title": "Change One Letter, Change Everything 🔐 #shorts",
-   "published": "2026-12-04T17:00:26+00:00",
-   "description": "SHA-256 turns any data into a 64-character fingerprint. Change one letter and the result changes completely: the avalanche effect that protects every bitcoin block.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto #cryptography",
-   "views": 17,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/qffV8tHRqC0",
-   "thumb": "assets/yt/qffV8tHRqC0.webp"
-  },
-  {
-   "id": "LrLJOAGqtGw",
-   "title": "Bitcoin Halving Explained: What Happens Every 4 Years?",
-   "published": "2026-12-04T15:00:31+00:00",
-   "description": "Every 210,000 blocks the bitcoin block reward is cut in half. How the halving works, its history from 50 to 3.125 BTC, the 21 million cap and what it means for miners. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 The block reward\n0:34 The rule\n0:50 History\n1:17 21 million\n1:33 What it means for miners\n1:53 And the price?\n2:12 Recap\n2:24 Why halving exists\n2:46 Why ~4 years?\n3:07 The last bitco",
-   "views": 10,
-   "likes": 0,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=LrLJOAGqtGw",
-   "thumb": "assets/yt/LrLJOAGqtGw.webp"
-  },
-  {
-   "id": "gLHvW-oZX9c",
-   "title": "A Particle From Space Changed an Election 🌌 #shorts",
-   "published": "2026-12-04T11:00:21+00:00",
-   "description": "In 2003 a Belgian electronic vote gave a candidate 4,096 extra votes, exactly 2^12. A cosmic-ray bit flip was the most likely cause. That's why servers use ECC memory.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #tech #science #computers",
-   "views": 23,
-   "likes": 1,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/gLHvW-oZX9c",
-   "thumb": "assets/yt/gLHvW-oZX9c.webp"
   }
  ]
 }
