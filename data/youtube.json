@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T23:35:32.545Z",
+ "updatedAt": "2026-12-09T11:26:49.677Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,11 +10,22 @@
  },
  "videos": [
   {
+   "id": "2lcAgkAgfCU",
+   "title": "Why 3D Prints Turn Into Spaghetti 🍝 #shorts",
+   "published": "2026-12-09T11:00:06+00:00",
+   "description": "The print came loose, but the printer keeps going in mid-air. Clean bed, good first layer, brim, and AI spaghetti detection help.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #3dprintfail",
+   "views": 4,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/2lcAgkAgfCU",
+   "thumb": "assets/yt/2lcAgkAgfCU.webp"
+  },
+  {
    "id": "XL-DgG7LXS4",
    "title": "Your 3D Printer Can Grow Trees 🌳 #shorts",
    "published": "2026-12-08T17:00:30+00:00",
    "description": "Tree supports branch out to hold only what needs support: less plastic, fewer contact points, cleaner surfaces on figures.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #3dprintingtips",
-   "views": 18,
+   "views": 20,
    "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/XL-DgG7LXS4",
@@ -25,7 +36,7 @@
    "title": "Clogged 3D Printer Nozzle? How to Fix It (and Stop It)",
    "published": "2026-12-08T15:00:39+00:00",
    "description": "Clicking extruder, thin lines, nothing coming out? How to recognise a clog, the 5 common causes, the cold pull trick, when to replace the nozzle and how to prevent clogs for good.\n\nChapters:\n0:00 Intro\n0:12 The signs\n0:27 Common causes\n0:40 Heat creep\n1:02 Quick fix\n1:21 Cold pull\n1:47 Replace the nozzle\n2:04 Bowden tube gap\n2:22 Prevent it\n2:45 Special filaments\n3:07 Partial clogs\n3:33 Cheat shee",
-   "views": 8,
+   "views": 11,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=EFqV_2Ptayg",
@@ -47,7 +58,7 @@
    "title": "Yes, You Can 3D Print Real Glass 🔥 #shorts",
    "published": "2026-12-07T17:00:14+00:00",
    "description": "In 2015 MIT researchers printed molten glass at over 1,000 °C, layer by layer, in a heated chamber.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #science",
-   "views": 184,
+   "views": 191,
    "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/KHLPQ_kz4PQ",
@@ -58,7 +69,7 @@
    "title": "How to 3D Print 2x Faster (Without Ugly Prints)",
    "published": "2026-12-07T15:00:21+00:00",
    "description": "Your 3D printer is probably limited by flow, not motors. Volumetric flow, thicker layers, a 0.6 mm nozzle, acceleration and input shaping: how to print faster and keep quality.\n\nChapters:\n0:00 Intro\n0:14 The real limit\n0:37 Do the math\n1:07 Find your max flow\n1:31 Thicker layers\n1:52 Bigger nozzle\n2:15 Acceleration\n2:41 Input shaping\n3:03 Speed where it counts\n3:23 Cooling\n3:44 Cheat sheet\n3:58 Ou",
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=_LFWAJQ5McY",
@@ -113,7 +124,7 @@
    "title": "Bitcoin Miners Guess a Sextillion Times per Second 🤯 #shorts",
    "published": "2026-12-05T17:00:11+00:00",
    "description": "Miners change the nonce and hash again and again, around a zettahash per second network-wide. The difficulty keeps blocks at about 10 minutes.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #mining #crypto",
-   "views": 45,
+   "views": 48,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/odRlbQviXoA",
@@ -124,22 +135,11 @@
    "title": "Bitcoin Lightning Network Explained Simply",
    "published": "2026-12-05T15:00:30+00:00",
    "description": "How can you buy a coffee with bitcoin? The Lightning Network uses payment channels for payments in seconds with tiny fees. How it works, pros, trade-offs and when to use it. Not financial advice.\n\nChapters:\n0:00 Intro\n0:17 The problem\n0:34 Payment channels\n0:57 The network\n1:19 Why it's great\n1:35 The trade-offs\n1:54 On-chain vs Lightning\n2:05 Bonus · ESP32\n2:20 How to try it\n2:44 Where it's used\n",
-   "views": 15,
+   "views": 17,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=Ii_aTlWe9qw",
    "thumb": "assets/yt/Ii_aTlWe9qw.webp"
-  },
-  {
-   "id": "oV5WuhTDWvM",
-   "title": "You Don't Need to Buy a Whole Bitcoin #shorts",
-   "published": "2026-12-05T11:00:04+00:00",
-   "description": "One bitcoin = 100,000,000 satoshis (sats). You can buy small amounts, and Lightning prices are often shown in sats. Not financial advice.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto #sats",
-   "views": 27,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/oV5WuhTDWvM",
-   "thumb": "assets/yt/oV5WuhTDWvM.webp"
   }
  ]
 }
