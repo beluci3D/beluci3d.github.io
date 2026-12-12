@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T02:36:36.088Z",
+ "updatedAt": "2026-12-12T18:17:13.330Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,12 +10,45 @@
  },
  "videos": [
   {
+   "id": "mtCRHD0zQeg",
+   "title": "Some People Heat Their Homes With Bitcoin Miners 🔥 #shorts",
+   "published": "2026-12-12T17:00:00+00:00",
+   "description": "A miner turns almost all its electricity into heat, like an electric heater. Only sensible in winter with cheap power. Not financial advice.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #mining",
+   "views": 0,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/mtCRHD0zQeg",
+   "thumb": "assets/yt/mtCRHD0zQeg.webp"
+  },
+  {
+   "id": "4BiRz5fHj0A",
+   "title": "7 Cheap 3D Printer Upgrades That Actually Matter",
+   "published": "2026-12-12T15:00:39+00:00",
+   "description": "PEI sheet, filament dryer, spare nozzles, silicone sock, calipers, light & camera and a free firmware upgrade. Plus the upgrades you can skip.\n\nChapters:\n0:00 Intro\n0:11 1 · PEI sheet\n0:30 2 · Filament dryer\n0:53 3 · Spare nozzles\n1:11 4 · Silicone sock\n1:25 5 · Calipers\n1:38 6 · Light & camera\n1:58 7 · Firmware\n2:19 Upgrades to skip\n2:37 Free: maintenance\n2:58 Upgrade in this order\n3:19 Cheat she",
+   "views": 1,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=4BiRz5fHj0A",
+   "thumb": "assets/yt/4BiRz5fHj0A.webp"
+  },
+  {
+   "id": "FKisMlgEkCc",
+   "title": "Bitcoin You Can Never Spend 🧹 #shorts",
+   "published": "2026-12-12T11:00:25+00:00",
+   "description": "Dust is an amount so small that the fee to send it costs more than it's worth. Unexpected tiny deposits can be dusting attacks: don't touch them.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto",
+   "views": 11,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/FKisMlgEkCc",
+   "thumb": "assets/yt/FKisMlgEkCc.webp"
+  },
+  {
    "id": "cxRCK0wad7A",
    "title": "January 19, 2038: The Next Y2K ⏰ #shorts",
    "published": "2026-12-11T17:00:32+00:00",
    "description": "Signed 32-bit Unix time overflows at 03:14:07 UTC on January 19, 2038, and jumps back to 1901. 64-bit time fixes it.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #tech #programming",
-   "views": 23,
-   "likes": 0,
+   "views": 104,
+   "likes": 3,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/cxRCK0wad7A",
    "thumb": "assets/yt/cxRCK0wad7A.webp"
@@ -25,7 +58,7 @@
    "title": "How to Design Your Own 3D Prints (Free CAD for Beginners)",
    "published": "2026-12-11T15:00:29+00:00",
    "description": "Tinkercad, Fusion, Onshape or FreeCAD? The basic CAD workflow, why calipers matter, and the design rules for parts that print well the first time.\n\nChapters:\n0:00 Intro\n0:16 Free programs\n0:35 Blocks vs sketches\n1:01 The basic workflow\n1:23 Measure first\n1:40 Design for printing\n1:59 More rules\n2:25 Your first project\n2:45 How to learn\n3:00 Export settings\n3:24 Remix existing models\n3:43 Outro\n\nSo",
-   "views": 5,
+   "views": 14,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=xLA07COI2KQ",
@@ -36,7 +69,7 @@
    "title": "A Phone Chip Flew a Helicopter on Mars 🚁 #shorts",
    "published": "2026-12-11T11:00:23+00:00",
    "description": "NASA's Ingenuity used a Qualcomm Snapdragon 801 phone processor and flew 72 times instead of the planned 5.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #space #nasa #tech",
-   "views": 45,
+   "views": 49,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/ccAP4_FkUj0",
@@ -47,7 +80,7 @@
    "title": "There's a Watchdog Inside Your Devices 🐕 #shorts",
    "published": "2026-12-10T17:00:19+00:00",
    "description": "A watchdog timer restarts a frozen chip automatically when the program stops checking in. Your ESP32 has one too.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #esp32 #electronics #tech",
-   "views": 95,
+   "views": 108,
    "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/9XrOnu7eRAQ",
@@ -58,7 +91,7 @@
    "title": "How to Join 3D Printed Parts: Inserts, Screws & Glue",
    "published": "2026-12-10T15:00:18+00:00",
    "description": "Heat-set inserts, self-tapping screws, captive nuts, the right glue for PLA, PETG and ABS, snap-fits and splitting big parts. How to join 3D printed parts so they hold.\n\nChapters:\n0:00 Intro\n0:13 Tolerances first\n0:35 Heat-set inserts\n0:56 Self-tapping screws\n1:13 Captive nuts\n1:31 Which glue?\n1:55 Snap-fits\n2:14 Split big parts\n2:30 Alignment pins\n2:51 Common mistakes\n3:13 Cheat sheet\n3:26 Outro\n",
-   "views": 19,
+   "views": 20,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=YJKzWawh8PY",
@@ -69,7 +102,7 @@
    "title": "Read Any Resistor in 5 Seconds 🌈 #shorts",
    "published": "2026-12-10T11:00:30+00:00",
    "description": "Each color is a number: black 0, brown 1, red 2, orange 3, yellow 4... Brown-black-red = 1 kΩ. Gold band = ±5%.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #electronics #arduino",
-   "views": 71,
+   "views": 81,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/ntaCtLzV4Wo",
@@ -80,7 +113,7 @@
    "title": "Every LED on This Strip Has Its Own Chip 💡 #shorts",
    "published": "2026-12-09T17:00:28+00:00",
    "description": "Addressable LEDs like the WS2812 read their color from one data wire and pass the rest on, so one pin controls hundreds of LEDs.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #esp32 #arduino #leds",
-   "views": 105,
+   "views": 106,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/t6LYkGhq4_w",
@@ -107,39 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/2lcAgkAgfCU",
    "thumb": "assets/yt/2lcAgkAgfCU.webp"
-  },
-  {
-   "id": "XL-DgG7LXS4",
-   "title": "Your 3D Printer Can Grow Trees 🌳 #shorts",
-   "published": "2026-12-08T17:00:30+00:00",
-   "description": "Tree supports branch out to hold only what needs support: less plastic, fewer contact points, cleaner surfaces on figures.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #3dprintingtips",
-   "views": 18,
-   "likes": 1,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/XL-DgG7LXS4",
-   "thumb": "assets/yt/XL-DgG7LXS4.webp"
-  },
-  {
-   "id": "EFqV_2Ptayg",
-   "title": "Clogged 3D Printer Nozzle? How to Fix It (and Stop It)",
-   "published": "2026-12-08T15:00:39+00:00",
-   "description": "Clicking extruder, thin lines, nothing coming out? How to recognise a clog, the 5 common causes, the cold pull trick, when to replace the nozzle and how to prevent clogs for good.\n\nChapters:\n0:00 Intro\n0:12 The signs\n0:27 Common causes\n0:40 Heat creep\n1:02 Quick fix\n1:21 Cold pull\n1:47 Replace the nozzle\n2:04 Bowden tube gap\n2:22 Prevent it\n2:45 Special filaments\n3:07 Partial clogs\n3:33 Cheat shee",
-   "views": 20,
-   "likes": 0,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=EFqV_2Ptayg",
-   "thumb": "assets/yt/EFqV_2Ptayg.webp"
-  },
-  {
-   "id": "HhJXY9G02Hw",
-   "title": "Houses on the Moon Could Be 3D Printed From Moon Dust 🌕 #shorts",
-   "published": "2026-12-08T11:00:23+00:00",
-   "description": "ESA and architects printed a 1.5-tonne building block from simulated lunar soil. Using local material saves shipping it from Earth.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #3dprinting #space",
-   "views": 59,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/HhJXY9G02Hw",
-   "thumb": "assets/yt/HhJXY9G02Hw.webp"
   }
  ]
 }
