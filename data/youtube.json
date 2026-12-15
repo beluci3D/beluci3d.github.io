@@ -1,20 +1,31 @@
 {
- "updatedAt": "2026-12-14T19:20:42.643Z",
+ "updatedAt": "2026-12-15T15:37:11.022Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
   "title": "Beluci ",
   "url": "https://www.youtube.com/@Belutschy",
-  "subscribers": "211",
-  "videoCount": "149"
+  "subscribers": "214",
+  "videoCount": "150"
  },
  "videos": [
+  {
+   "id": "UNZwHvIfF-k",
+   "title": "MicroPython vs Arduino C++: Which Should You Learn?",
+   "published": "2026-12-15T15:00:23+00:00",
+   "description": "Python or C++ for your ESP32 or Raspberry Pi Pico? How MicroPython works, the REPL, speed, memory and libraries compared, and which one is right for you.\n\nChapters:\n0:00 Intro\n0:16 What is MicroPython?\n0:41 Same task, two languages\n1:11 The REPL\n1:30 Speed\n1:54 Comparison\n2:12 Which one for you?\n2:32 Getting started\n2:50 Libraries\n3:13 Best of both\n3:34 Outro\n\nSources: micropython.org documentatio",
+   "views": 0,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=UNZwHvIfF-k",
+   "thumb": "assets/yt/UNZwHvIfF-k.webp"
+  },
   {
    "id": "Ct5uEf82Agw",
    "title": "ESP32-CAM: A WiFi Camera for a Few Dollars (Setup & Pitfalls)",
    "published": "2026-12-14T15:00:15+00:00",
    "description": "What's on the ESP32-CAM, how to upload code without a USB port, the CameraWebServer example, the power problem that causes restarts, project ideas and limits.\n\nChapters:\n0:00 Intro\n0:14 What's on it\n0:33 The USB problem\n0:58 Setup\n1:33 Trap 2: power\n1:53 Project ideas\n2:06 Limits\n2:29 Privacy\n2:44 Time-lapse to SD\n3:05 Free pins\n3:29 Outro\n\nSources: Espressif arduino-esp32 CameraWebServer example;",
-   "views": 2,
+   "views": 14,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=Ct5uEf82Agw",
@@ -25,7 +36,7 @@
    "title": "Satoshi's Last Message ✉️ #shorts",
    "published": "2026-12-14T11:00:23+00:00",
    "description": "In April 2011 Satoshi Nakamoto wrote: \"I've moved on to other things.\" Then silence. Who do you think Satoshi is?\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #satoshi",
-   "views": 36,
+   "views": 64,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/2gv4Tx9YVL8",
@@ -36,7 +47,7 @@
    "title": "This Address Eats Bitcoin 🔥 #shorts",
    "published": "2026-12-13T17:00:00+00:00",
    "description": "Burn addresses are valid but have no known private key, so coins sent there are locked forever. Always double-check addresses.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/mXWm5ycqN3I",
@@ -47,7 +58,7 @@
    "title": "Electronics Basics Every Maker Needs (Ohm's Law Made Easy)",
    "published": "2026-12-13T15:00:04+00:00",
    "description": "Voltage, current, resistance, Ohm's law, the LED resistor calculation, power, series vs parallel, protecting your pins and pull-up resistors, explained simply for Arduino and ESP32 makers.\n\nChapters:\n0:00 Intro\n0:14 Voltage, current, resistance\n0:37 Ohm's law\n0:52 The LED resistor\n1:26 Power\n1:46 Series vs parallel\n2:06 Protect your pins\n2:32 Pull-up resistors\n2:56 The tools you need\n3:17 Using a ",
-   "views": 25,
+   "views": 39,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=A_GVtA7veE0",
@@ -58,7 +69,7 @@
    "title": "Bitcoin Addresses That Spell Words ✨ #shorts",
    "published": "2026-12-13T11:00:32+00:00",
    "description": "Vanity addresses are generated until the address starts with chosen letters. Each extra letter is about 58× harder. Only make keys yourself, offline.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto",
-   "views": 26,
+   "views": 31,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/l88ZdH6nDsY",
@@ -69,7 +80,7 @@
    "title": "Some People Heat Their Homes With Bitcoin Miners 🔥 #shorts",
    "published": "2026-12-12T17:00:00+00:00",
    "description": "A miner turns almost all its electricity into heat, like an electric heater. Only sensible in winter with cheap power. Not financial advice.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #mining",
-   "views": 36,
+   "views": 37,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/mtCRHD0zQeg",
@@ -80,8 +91,8 @@
    "title": "7 Cheap 3D Printer Upgrades That Actually Matter",
    "published": "2026-12-12T15:00:39+00:00",
    "description": "PEI sheet, filament dryer, spare nozzles, silicone sock, calipers, light & camera and a free firmware upgrade. Plus the upgrades you can skip.\n\nChapters:\n0:00 Intro\n0:11 1 · PEI sheet\n0:30 2 · Filament dryer\n0:53 3 · Spare nozzles\n1:11 4 · Silicone sock\n1:25 5 · Calipers\n1:38 6 · Light & camera\n1:58 7 · Firmware\n2:19 Upgrades to skip\n2:37 Free: maintenance\n2:58 Upgrade in this order\n3:19 Cheat she",
-   "views": 34,
-   "likes": 1,
+   "views": 41,
+   "likes": 2,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=4BiRz5fHj0A",
    "thumb": "assets/yt/4BiRz5fHj0A.webp"
@@ -113,7 +124,7 @@
    "title": "How to Design Your Own 3D Prints (Free CAD for Beginners)",
    "published": "2026-12-11T15:00:29+00:00",
    "description": "Tinkercad, Fusion, Onshape or FreeCAD? The basic CAD workflow, why calipers matter, and the design rules for parts that print well the first time.\n\nChapters:\n0:00 Intro\n0:16 Free programs\n0:35 Blocks vs sketches\n1:01 The basic workflow\n1:23 Measure first\n1:40 Design for printing\n1:59 More rules\n2:25 Your first project\n2:45 How to learn\n3:00 Export settings\n3:24 Remix existing models\n3:43 Outro\n\nSo",
-   "views": 37,
+   "views": 42,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=xLA07COI2KQ",
@@ -129,17 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/ccAP4_FkUj0",
    "thumb": "assets/yt/ccAP4_FkUj0.webp"
-  },
-  {
-   "id": "9XrOnu7eRAQ",
-   "title": "There's a Watchdog Inside Your Devices 🐕 #shorts",
-   "published": "2026-12-10T17:00:19+00:00",
-   "description": "A watchdog timer restarts a frozen chip automatically when the program stops checking in. Your ESP32 has one too.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #esp32 #electronics #tech",
-   "views": 112,
-   "likes": 1,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/9XrOnu7eRAQ",
-   "thumb": "assets/yt/9XrOnu7eRAQ.webp"
   }
  ]
 }
