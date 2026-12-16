@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T08:36:41.062Z",
+ "updatedAt": "2026-12-16T19:28:22.287Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,11 +10,22 @@
  },
  "videos": [
   {
+   "id": "MjHzhJwF4nM",
+   "title": "How to Power ESP32 & Arduino Projects (USB, Battery, Solar)",
+   "published": "2026-12-16T15:00:35+00:00",
+   "description": "USB, VIN, 9 V vs AA vs 18650, lithium cells and chargers, LDO vs buck converter, how long a battery lasts, the power bank trap, solar and battery safety.\n\nChapters:\n0:00 Intro\n0:17 USB & pins\n0:42 Battery options\n1:13 Lithium cells\n1:43 LDO vs buck\n2:08 How long will it last?\n2:33 Power bank trap\n2:53 Solar\n3:13 Battery safety\n3:31 Measure your current\n3:55 Capacitors\n4:17 Outro\n\nSources: Battery ",
+   "views": 1,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=MjHzhJwF4nM",
+   "thumb": "assets/yt/MjHzhJwF4nM.webp"
+  },
+  {
    "id": "UNZwHvIfF-k",
    "title": "MicroPython vs Arduino C++: Which Should You Learn?",
    "published": "2026-12-15T15:00:23+00:00",
    "description": "Python or C++ for your ESP32 or Raspberry Pi Pico? How MicroPython works, the REPL, speed, memory and libraries compared, and which one is right for you.\n\nChapters:\n0:00 Intro\n0:16 What is MicroPython?\n0:41 Same task, two languages\n1:11 The REPL\n1:30 Speed\n1:54 Comparison\n2:12 Which one for you?\n2:32 Getting started\n2:50 Libraries\n3:13 Best of both\n3:34 Outro\n\nSources: micropython.org documentatio",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=UNZwHvIfF-k",
@@ -36,7 +47,7 @@
    "title": "Satoshi's Last Message ✉️ #shorts",
    "published": "2026-12-14T11:00:23+00:00",
    "description": "In April 2011 Satoshi Nakamoto wrote: \"I've moved on to other things.\" Then silence. Who do you think Satoshi is?\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #satoshi",
-   "views": 70,
+   "views": 73,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/2gv4Tx9YVL8",
@@ -58,7 +69,7 @@
    "title": "Electronics Basics Every Maker Needs (Ohm's Law Made Easy)",
    "published": "2026-12-13T15:00:04+00:00",
    "description": "Voltage, current, resistance, Ohm's law, the LED resistor calculation, power, series vs parallel, protecting your pins and pull-up resistors, explained simply for Arduino and ESP32 makers.\n\nChapters:\n0:00 Intro\n0:14 Voltage, current, resistance\n0:37 Ohm's law\n0:52 The LED resistor\n1:26 Power\n1:46 Series vs parallel\n2:06 Protect your pins\n2:32 Pull-up resistors\n2:56 The tools you need\n3:17 Using a ",
-   "views": 44,
+   "views": 43,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=A_GVtA7veE0",
@@ -91,7 +102,7 @@
    "title": "7 Cheap 3D Printer Upgrades That Actually Matter",
    "published": "2026-12-12T15:00:39+00:00",
    "description": "PEI sheet, filament dryer, spare nozzles, silicone sock, calipers, light & camera and a free firmware upgrade. Plus the upgrades you can skip.\n\nChapters:\n0:00 Intro\n0:11 1 · PEI sheet\n0:30 2 · Filament dryer\n0:53 3 · Spare nozzles\n1:11 4 · Silicone sock\n1:25 5 · Calipers\n1:38 6 · Light & camera\n1:58 7 · Firmware\n2:19 Upgrades to skip\n2:37 Free: maintenance\n2:58 Upgrade in this order\n3:19 Cheat she",
-   "views": 44,
+   "views": 46,
    "likes": 2,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=4BiRz5fHj0A",
@@ -129,17 +140,6 @@
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=xLA07COI2KQ",
    "thumb": "assets/yt/xLA07COI2KQ.webp"
-  },
-  {
-   "id": "ccAP4_FkUj0",
-   "title": "A Phone Chip Flew a Helicopter on Mars 🚁 #shorts",
-   "published": "2026-12-11T11:00:23+00:00",
-   "description": "NASA's Ingenuity used a Qualcomm Snapdragon 801 phone processor and flew 72 times instead of the planned 5.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #space #nasa #tech",
-   "views": 55,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/ccAP4_FkUj0",
-   "thumb": "assets/yt/ccAP4_FkUj0.webp"
   }
  ]
 }
