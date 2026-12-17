@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T17:56:17.715Z",
+ "updatedAt": "2026-12-17T22:08:17.998Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -14,7 +14,7 @@
    "title": "DC Motor vs Servo vs Stepper: Which Motor Do You Need?",
    "published": "2026-12-17T15:00:33+00:00",
    "description": "How DC motors, servos and stepper motors work, which drivers they need (H-bridge, TMC2209, ULN2003), how to protect your board, and project ideas.\n\nChapters:\n0:00 Intro\n0:14 Rule number one\n0:40 DC motors\n1:12 Servos\n1:44 Steppers\n2:18 Comparison\n2:28 Protect your circuit\n2:51 Project ideas\n3:05 Powering motors\n3:27 Common mistakes\n3:48 Outro\n\nSources: Driver datasheets (TB6612FNG, DRV8833, A4988,",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=tNtw6gxCgmU",
@@ -25,7 +25,7 @@
    "title": "How to Power ESP32 & Arduino Projects (USB, Battery, Solar)",
    "published": "2026-12-16T15:00:35+00:00",
    "description": "USB, VIN, 9 V vs AA vs 18650, lithium cells and chargers, LDO vs buck converter, how long a battery lasts, the power bank trap, solar and battery safety.\n\nChapters:\n0:00 Intro\n0:17 USB & pins\n0:42 Battery options\n1:13 Lithium cells\n1:43 LDO vs buck\n2:08 How long will it last?\n2:33 Power bank trap\n2:53 Solar\n3:13 Battery safety\n3:31 Measure your current\n3:55 Capacitors\n4:17 Outro\n\nSources: Battery ",
-   "views": 8,
+   "views": 12,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=MjHzhJwF4nM",
