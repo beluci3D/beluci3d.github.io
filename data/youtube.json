@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T12:49:42.103Z",
+ "updatedAt": "2026-12-18T19:46:52.904Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -9,6 +9,17 @@
   "videoCount": "150"
  },
  "videos": [
+  {
+   "id": "L5nfDo2aGiE",
+   "title": "UART vs I2C vs SPI Explained Simply",
+   "published": "2026-12-18T15:00:02+00:00",
+   "description": "How UART, I2C and SPI work, which wires they need, why I2C uses addresses, why SPI is fastest, voltage levels and how to tell which one a module uses.\n\nChapters:\n0:00 Intro\n0:15 Why protocols?\n0:31 UART\n1:02 I2C\n1:34 I2C tip\n1:52 SPI\n2:16 Comparison\n2:32 Voltage levels\n2:54 How to tell\n3:12 Debugging tips\n3:32 Other protocols\n3:54 Outro\n\nSources: NXP I2C-bus specification (UM10204); module datashe",
+   "views": 1,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=L5nfDo2aGiE",
+   "thumb": "assets/yt/L5nfDo2aGiE.webp"
+  },
   {
    "id": "tNtw6gxCgmU",
    "title": "DC Motor vs Servo vs Stepper: Which Motor Do You Need?",
@@ -36,7 +47,7 @@
    "title": "MicroPython vs Arduino C++: Which Should You Learn?",
    "published": "2026-12-15T15:00:23+00:00",
    "description": "Python or C++ for your ESP32 or Raspberry Pi Pico? How MicroPython works, the REPL, speed, memory and libraries compared, and which one is right for you.\n\nChapters:\n0:00 Intro\n0:16 What is MicroPython?\n0:41 Same task, two languages\n1:11 The REPL\n1:30 Speed\n1:54 Comparison\n2:12 Which one for you?\n2:32 Getting started\n2:50 Libraries\n3:13 Best of both\n3:34 Outro\n\nSources: micropython.org documentatio",
-   "views": 15,
+   "views": 16,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=UNZwHvIfF-k",
@@ -47,7 +58,7 @@
    "title": "ESP32-CAM: A WiFi Camera for a Few Dollars (Setup & Pitfalls)",
    "published": "2026-12-14T15:00:15+00:00",
    "description": "What's on the ESP32-CAM, how to upload code without a USB port, the CameraWebServer example, the power problem that causes restarts, project ideas and limits.\n\nChapters:\n0:00 Intro\n0:14 What's on it\n0:33 The USB problem\n0:58 Setup\n1:33 Trap 2: power\n1:53 Project ideas\n2:06 Limits\n2:29 Privacy\n2:44 Time-lapse to SD\n3:05 Free pins\n3:29 Outro\n\nSources: Espressif arduino-esp32 CameraWebServer example;",
-   "views": 22,
+   "views": 25,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=Ct5uEf82Agw",
@@ -113,7 +124,7 @@
    "title": "7 Cheap 3D Printer Upgrades That Actually Matter",
    "published": "2026-12-12T15:00:39+00:00",
    "description": "PEI sheet, filament dryer, spare nozzles, silicone sock, calipers, light & camera and a free firmware upgrade. Plus the upgrades you can skip.\n\nChapters:\n0:00 Intro\n0:11 1 · PEI sheet\n0:30 2 · Filament dryer\n0:53 3 · Spare nozzles\n1:11 4 · Silicone sock\n1:25 5 · Calipers\n1:38 6 · Light & camera\n1:58 7 · Firmware\n2:19 Upgrades to skip\n2:37 Free: maintenance\n2:58 Upgrade in this order\n3:19 Cheat she",
-   "views": 57,
+   "views": 58,
    "likes": 2,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=4BiRz5fHj0A",
@@ -129,17 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/FKisMlgEkCc",
    "thumb": "assets/yt/FKisMlgEkCc.webp"
-  },
-  {
-   "id": "cxRCK0wad7A",
-   "title": "January 19, 2038: The Next Y2K ⏰ #shorts",
-   "published": "2026-12-11T17:00:32+00:00",
-   "description": "Signed 32-bit Unix time overflows at 03:14:07 UTC on January 19, 2038, and jumps back to 1901. 64-bit time fixes it.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #tech #programming",
-   "views": 161,
-   "likes": 3,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/cxRCK0wad7A",
-   "thumb": "assets/yt/cxRCK0wad7A.webp"
   }
  ]
 }
