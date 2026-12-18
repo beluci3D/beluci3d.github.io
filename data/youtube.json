@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T05:26:04.712Z",
+ "updatedAt": "2026-12-18T12:49:42.103Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -36,7 +36,7 @@
    "title": "MicroPython vs Arduino C++: Which Should You Learn?",
    "published": "2026-12-15T15:00:23+00:00",
    "description": "Python or C++ for your ESP32 or Raspberry Pi Pico? How MicroPython works, the REPL, speed, memory and libraries compared, and which one is right for you.\n\nChapters:\n0:00 Intro\n0:16 What is MicroPython?\n0:41 Same task, two languages\n1:11 The REPL\n1:30 Speed\n1:54 Comparison\n2:12 Which one for you?\n2:32 Getting started\n2:50 Libraries\n3:13 Best of both\n3:34 Outro\n\nSources: micropython.org documentatio",
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=UNZwHvIfF-k",
