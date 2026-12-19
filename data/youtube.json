@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T09:16:13.570Z",
+ "updatedAt": "2026-12-19T15:02:50.253Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -9,6 +9,17 @@
   "videoCount": "150"
  },
  "videos": [
+  {
+   "id": "MTkeF6RazqE",
+   "title": "Proof of Work vs Proof of Stake Explained Simply",
+   "published": "2026-12-19T15:00:05+00:00",
+   "description": "How Bitcoin's proof of work and Ethereum's proof of stake keep a blockchain honest, why The Merge cut energy use by ~99.95 %, and the trade-offs. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 The problem\n0:38 Proof of Work\n0:59 Why PoW is secure\n1:17 Proof of Stake\n1:43 Energy\n2:01 Trade-offs\n2:27 Comparison\n2:39 What it means for you\n3:00 Where it came from\n3:27 Other coins\n3:47 Outro\n\nSources",
+   "views": 0,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=MTkeF6RazqE",
+   "thumb": "assets/yt/MTkeF6RazqE.webp"
+  },
   {
    "id": "L5nfDo2aGiE",
    "title": "UART vs I2C vs SPI Explained Simply",
@@ -36,7 +47,7 @@
    "title": "How to Power ESP32 & Arduino Projects (USB, Battery, Solar)",
    "published": "2026-12-16T15:00:35+00:00",
    "description": "USB, VIN, 9 V vs AA vs 18650, lithium cells and chargers, LDO vs buck converter, how long a battery lasts, the power bank trap, solar and battery safety.\n\nChapters:\n0:00 Intro\n0:17 USB & pins\n0:42 Battery options\n1:13 Lithium cells\n1:43 LDO vs buck\n2:08 How long will it last?\n2:33 Power bank trap\n2:53 Solar\n3:13 Battery safety\n3:31 Measure your current\n3:55 Capacitors\n4:17 Outro\n\nSources: Battery ",
-   "views": 16,
+   "views": 17,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=MjHzhJwF4nM",
@@ -58,7 +69,7 @@
    "title": "ESP32-CAM: A WiFi Camera for a Few Dollars (Setup & Pitfalls)",
    "published": "2026-12-14T15:00:15+00:00",
    "description": "What's on the ESP32-CAM, how to upload code without a USB port, the CameraWebServer example, the power problem that causes restarts, project ideas and limits.\n\nChapters:\n0:00 Intro\n0:14 What's on it\n0:33 The USB problem\n0:58 Setup\n1:33 Trap 2: power\n1:53 Project ideas\n2:06 Limits\n2:29 Privacy\n2:44 Time-lapse to SD\n3:05 Free pins\n3:29 Outro\n\nSources: Espressif arduino-esp32 CameraWebServer example;",
-   "views": 29,
+   "views": 30,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=Ct5uEf82Agw",
@@ -129,17 +140,6 @@
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=4BiRz5fHj0A",
    "thumb": "assets/yt/4BiRz5fHj0A.webp"
-  },
-  {
-   "id": "FKisMlgEkCc",
-   "title": "Bitcoin You Can Never Spend 🧹 #shorts",
-   "published": "2026-12-12T11:00:25+00:00",
-   "description": "Dust is an amount so small that the fee to send it costs more than it's worth. Unexpected tiny deposits can be dusting attacks: don't touch them.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto",
-   "views": 18,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/FKisMlgEkCc",
-   "thumb": "assets/yt/FKisMlgEkCc.webp"
   }
  ]
 }
