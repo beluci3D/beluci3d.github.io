@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T12:20:32.633Z",
+ "updatedAt": "2026-12-20T19:21:07.899Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,11 +10,22 @@
  },
  "videos": [
   {
+   "id": "_fQVxSOaEh0",
+   "title": "Stablecoins Explained: How Can Crypto Always Be $1?",
+   "published": "2026-12-20T15:00:34+00:00",
+   "description": "Fiat-backed (USDT, USDC), crypto-backed (DAI) and algorithmic stablecoins, what happened to TerraUSD, the USDC depeg, regulation and the risks. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 What is a stablecoin?\n0:38 Type 1: fiat-backed\n1:02 Type 2: crypto-backed\n1:25 Type 3: algorithmic\n1:45 Even big ones can wobble\n2:08 Why people use them\n2:24 Regulation\n2:48 Risks\n3:09 How to buy & send\n3:3",
+   "views": 0,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=_fQVxSOaEh0",
+   "thumb": "assets/yt/_fQVxSOaEh0.webp"
+  },
+  {
    "id": "9v3ARLy0PAM",
    "title": "Your Slicer Has an Iron 🔥 #shorts",
    "published": "2026-12-20T11:00:23+00:00",
    "description": "Ironing makes the top surface of your 3D prints smooth by running the hot nozzle over it one more time. #3dprinting #shorts #slicer",
-   "views": 1,
+   "views": 4,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/9v3ARLy0PAM",
@@ -25,7 +36,7 @@
    "title": "Proof of Work vs Proof of Stake Explained Simply",
    "published": "2026-12-19T15:00:05+00:00",
    "description": "How Bitcoin's proof of work and Ethereum's proof of stake keep a blockchain honest, why The Merge cut energy use by ~99.95 %, and the trade-offs. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 The problem\n0:38 Proof of Work\n0:59 Why PoW is secure\n1:17 Proof of Stake\n1:43 Energy\n2:01 Trade-offs\n2:27 Comparison\n2:39 What it means for you\n3:00 Where it came from\n3:27 Other coins\n3:47 Outro\n\nSources",
-   "views": 4,
+   "views": 3,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=MTkeF6RazqE",
@@ -58,7 +69,7 @@
    "title": "How to Power ESP32 & Arduino Projects (USB, Battery, Solar)",
    "published": "2026-12-16T15:00:35+00:00",
    "description": "USB, VIN, 9 V vs AA vs 18650, lithium cells and chargers, LDO vs buck converter, how long a battery lasts, the power bank trap, solar and battery safety.\n\nChapters:\n0:00 Intro\n0:17 USB & pins\n0:42 Battery options\n1:13 Lithium cells\n1:43 LDO vs buck\n2:08 How long will it last?\n2:33 Power bank trap\n2:53 Solar\n3:13 Battery safety\n3:31 Measure your current\n3:55 Capacitors\n4:17 Outro\n\nSources: Battery ",
-   "views": 21,
+   "views": 22,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=MjHzhJwF4nM",
@@ -69,7 +80,7 @@
    "title": "MicroPython vs Arduino C++: Which Should You Learn?",
    "published": "2026-12-15T15:00:23+00:00",
    "description": "Python or C++ for your ESP32 or Raspberry Pi Pico? How MicroPython works, the REPL, speed, memory and libraries compared, and which one is right for you.\n\nChapters:\n0:00 Intro\n0:16 What is MicroPython?\n0:41 Same task, two languages\n1:11 The REPL\n1:30 Speed\n1:54 Comparison\n2:12 Which one for you?\n2:32 Getting started\n2:50 Libraries\n3:13 Best of both\n3:34 Outro\n\nSources: micropython.org documentatio",
-   "views": 24,
+   "views": 26,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=UNZwHvIfF-k",
@@ -80,7 +91,7 @@
    "title": "ESP32-CAM: A WiFi Camera for a Few Dollars (Setup & Pitfalls)",
    "published": "2026-12-14T15:00:15+00:00",
    "description": "What's on the ESP32-CAM, how to upload code without a USB port, the CameraWebServer example, the power problem that causes restarts, project ideas and limits.\n\nChapters:\n0:00 Intro\n0:14 What's on it\n0:33 The USB problem\n0:58 Setup\n1:33 Trap 2: power\n1:53 Project ideas\n2:06 Limits\n2:29 Privacy\n2:44 Time-lapse to SD\n3:05 Free pins\n3:29 Outro\n\nSources: Espressif arduino-esp32 CameraWebServer example;",
-   "views": 31,
+   "views": 35,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=Ct5uEf82Agw",
@@ -129,17 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/l88ZdH6nDsY",
    "thumb": "assets/yt/l88ZdH6nDsY.webp"
-  },
-  {
-   "id": "mtCRHD0zQeg",
-   "title": "Some People Heat Their Homes With Bitcoin Miners 🔥 #shorts",
-   "published": "2026-12-12T17:00:00+00:00",
-   "description": "A miner turns almost all its electricity into heat, like an electric heater. Only sensible in winter with cheap power. Not financial advice.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #mining",
-   "views": 38,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/mtCRHD0zQeg",
-   "thumb": "assets/yt/mtCRHD0zQeg.webp"
   }
  ]
 }
