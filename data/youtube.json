@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T05:04:24.519Z",
+ "updatedAt": "2026-12-20T12:20:32.633Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,11 +10,22 @@
  },
  "videos": [
   {
+   "id": "9v3ARLy0PAM",
+   "title": "Your Slicer Has an Iron 🔥 #shorts",
+   "published": "2026-12-20T11:00:23+00:00",
+   "description": "Ironing makes the top surface of your 3D prints smooth by running the hot nozzle over it one more time. #3dprinting #shorts #slicer",
+   "views": 1,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/9v3ARLy0PAM",
+   "thumb": "assets/yt/9v3ARLy0PAM.webp"
+  },
+  {
    "id": "MTkeF6RazqE",
    "title": "Proof of Work vs Proof of Stake Explained Simply",
    "published": "2026-12-19T15:00:05+00:00",
    "description": "How Bitcoin's proof of work and Ethereum's proof of stake keep a blockchain honest, why The Merge cut energy use by ~99.95 %, and the trade-offs. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 The problem\n0:38 Proof of Work\n0:59 Why PoW is secure\n1:17 Proof of Stake\n1:43 Energy\n2:01 Trade-offs\n2:27 Comparison\n2:39 What it means for you\n3:00 Where it came from\n3:27 Other coins\n3:47 Outro\n\nSources",
-   "views": 1,
+   "views": 4,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=MTkeF6RazqE",
@@ -47,7 +58,7 @@
    "title": "How to Power ESP32 & Arduino Projects (USB, Battery, Solar)",
    "published": "2026-12-16T15:00:35+00:00",
    "description": "USB, VIN, 9 V vs AA vs 18650, lithium cells and chargers, LDO vs buck converter, how long a battery lasts, the power bank trap, solar and battery safety.\n\nChapters:\n0:00 Intro\n0:17 USB & pins\n0:42 Battery options\n1:13 Lithium cells\n1:43 LDO vs buck\n2:08 How long will it last?\n2:33 Power bank trap\n2:53 Solar\n3:13 Battery safety\n3:31 Measure your current\n3:55 Capacitors\n4:17 Outro\n\nSources: Battery ",
-   "views": 20,
+   "views": 21,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=MjHzhJwF4nM",
@@ -58,7 +69,7 @@
    "title": "MicroPython vs Arduino C++: Which Should You Learn?",
    "published": "2026-12-15T15:00:23+00:00",
    "description": "Python or C++ for your ESP32 or Raspberry Pi Pico? How MicroPython works, the REPL, speed, memory and libraries compared, and which one is right for you.\n\nChapters:\n0:00 Intro\n0:16 What is MicroPython?\n0:41 Same task, two languages\n1:11 The REPL\n1:30 Speed\n1:54 Comparison\n2:12 Which one for you?\n2:32 Getting started\n2:50 Libraries\n3:13 Best of both\n3:34 Outro\n\nSources: micropython.org documentatio",
-   "views": 21,
+   "views": 24,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=UNZwHvIfF-k",
@@ -80,7 +91,7 @@
    "title": "Satoshi's Last Message ✉️ #shorts",
    "published": "2026-12-14T11:00:23+00:00",
    "description": "In April 2011 Satoshi Nakamoto wrote: \"I've moved on to other things.\" Then silence. Who do you think Satoshi is?\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #satoshi",
-   "views": 78,
+   "views": 79,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/2gv4Tx9YVL8",
@@ -113,7 +124,7 @@
    "title": "Bitcoin Addresses That Spell Words ✨ #shorts",
    "published": "2026-12-13T11:00:32+00:00",
    "description": "Vanity addresses are generated until the address starts with chosen letters. Each extra letter is about 58× harder. Only make keys yourself, offline.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto",
-   "views": 32,
+   "views": 35,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/l88ZdH6nDsY",
@@ -129,17 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/mtCRHD0zQeg",
    "thumb": "assets/yt/mtCRHD0zQeg.webp"
-  },
-  {
-   "id": "4BiRz5fHj0A",
-   "title": "7 Cheap 3D Printer Upgrades That Actually Matter",
-   "published": "2026-12-12T15:00:39+00:00",
-   "description": "PEI sheet, filament dryer, spare nozzles, silicone sock, calipers, light & camera and a free firmware upgrade. Plus the upgrades you can skip.\n\nChapters:\n0:00 Intro\n0:11 1 · PEI sheet\n0:30 2 · Filament dryer\n0:53 3 · Spare nozzles\n1:11 4 · Silicone sock\n1:25 5 · Calipers\n1:38 6 · Light & camera\n1:58 7 · Firmware\n2:19 Upgrades to skip\n2:37 Free: maintenance\n2:58 Upgrade in this order\n3:19 Cheat she",
-   "views": 60,
-   "likes": 2,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=4BiRz5fHj0A",
-   "thumb": "assets/yt/4BiRz5fHj0A.webp"
   }
  ]
 }
