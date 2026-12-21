@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T00:24:29.157Z",
+ "updatedAt": "2026-12-21T10:38:52.613Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -14,7 +14,7 @@
    "title": "Stablecoins Explained: How Can Crypto Always Be $1?",
    "published": "2026-12-20T15:00:34+00:00",
    "description": "Fiat-backed (USDT, USDC), crypto-backed (DAI) and algorithmic stablecoins, what happened to TerraUSD, the USDC depeg, regulation and the risks. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 What is a stablecoin?\n0:38 Type 1: fiat-backed\n1:02 Type 2: crypto-backed\n1:25 Type 3: algorithmic\n1:45 Even big ones can wobble\n2:08 Why people use them\n2:24 Regulation\n2:48 Risks\n3:09 How to buy & send\n3:3",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=_fQVxSOaEh0",
@@ -47,7 +47,7 @@
    "title": "UART vs I2C vs SPI Explained Simply",
    "published": "2026-12-18T15:00:02+00:00",
    "description": "How UART, I2C and SPI work, which wires they need, why I2C uses addresses, why SPI is fastest, voltage levels and how to tell which one a module uses.\n\nChapters:\n0:00 Intro\n0:15 Why protocols?\n0:31 UART\n1:02 I2C\n1:34 I2C tip\n1:52 SPI\n2:16 Comparison\n2:32 Voltage levels\n2:54 How to tell\n3:12 Debugging tips\n3:32 Other protocols\n3:54 Outro\n\nSources: NXP I2C-bus specification (UM10204); module datashe",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=L5nfDo2aGiE",
@@ -91,7 +91,7 @@
    "title": "ESP32-CAM: A WiFi Camera for a Few Dollars (Setup & Pitfalls)",
    "published": "2026-12-14T15:00:15+00:00",
    "description": "What's on the ESP32-CAM, how to upload code without a USB port, the CameraWebServer example, the power problem that causes restarts, project ideas and limits.\n\nChapters:\n0:00 Intro\n0:14 What's on it\n0:33 The USB problem\n0:58 Setup\n1:33 Trap 2: power\n1:53 Project ideas\n2:06 Limits\n2:29 Privacy\n2:44 Time-lapse to SD\n3:05 Free pins\n3:29 Outro\n\nSources: Espressif arduino-esp32 CameraWebServer example;",
-   "views": 37,
+   "views": 39,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=Ct5uEf82Agw",
