@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T10:38:52.613Z",
+ "updatedAt": "2026-12-21T21:05:02.260Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,11 +10,33 @@
  },
  "videos": [
   {
+   "id": "4E8vdOgdMOI",
+   "title": "Bitcoin vs Ethereum: What's the Real Difference?",
+   "published": "2026-12-21T15:00:12+00:00",
+   "description": "Goals, supply, smart contracts, proof of work vs proof of stake, block times, fees and layer 2: Bitcoin and Ethereum compared simply. Not financial advice.\n\nChapters:\n0:00 Intro\n0:14 Different goals\n0:37 Supply\n1:02 Smart contracts\n1:24 Side by side\n1:43 Fees & layer 2\n2:04 The story\n2:25 Small units\n2:42 Before you buy\n2:59 Wallets & addresses\n3:22 How they change\n3:47 Outro\n\nSources: Bitcoin whi",
+   "views": 4,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=4E8vdOgdMOI",
+   "thumb": "assets/yt/4E8vdOgdMOI.webp"
+  },
+  {
+   "id": "-fV1vXlX99U",
+   "title": "This Infill Pattern Comes From Nature 🌿 #shorts",
+   "published": "2026-12-21T11:00:04+00:00",
+   "description": "Gyroid infill is a shape found in butterfly wings. It's strong in every direction and prints smoothly. #shorts",
+   "views": 77,
+   "likes": 1,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/-fV1vXlX99U",
+   "thumb": "assets/yt/-fV1vXlX99U.webp"
+  },
+  {
    "id": "_fQVxSOaEh0",
    "title": "Stablecoins Explained: How Can Crypto Always Be $1?",
    "published": "2026-12-20T15:00:34+00:00",
    "description": "Fiat-backed (USDT, USDC), crypto-backed (DAI) and algorithmic stablecoins, what happened to TerraUSD, the USDC depeg, regulation and the risks. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 What is a stablecoin?\n0:38 Type 1: fiat-backed\n1:02 Type 2: crypto-backed\n1:25 Type 3: algorithmic\n1:45 Even big ones can wobble\n2:08 Why people use them\n2:24 Regulation\n2:48 Risks\n3:09 How to buy & send\n3:3",
-   "views": 1,
+   "views": 4,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=_fQVxSOaEh0",
@@ -69,7 +91,7 @@
    "title": "How to Power ESP32 & Arduino Projects (USB, Battery, Solar)",
    "published": "2026-12-16T15:00:35+00:00",
    "description": "USB, VIN, 9 V vs AA vs 18650, lithium cells and chargers, LDO vs buck converter, how long a battery lasts, the power bank trap, solar and battery safety.\n\nChapters:\n0:00 Intro\n0:17 USB & pins\n0:42 Battery options\n1:13 Lithium cells\n1:43 LDO vs buck\n2:08 How long will it last?\n2:33 Power bank trap\n2:53 Solar\n3:13 Battery safety\n3:31 Measure your current\n3:55 Capacitors\n4:17 Outro\n\nSources: Battery ",
-   "views": 23,
+   "views": 27,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=MjHzhJwF4nM",
@@ -80,7 +102,7 @@
    "title": "MicroPython vs Arduino C++: Which Should You Learn?",
    "published": "2026-12-15T15:00:23+00:00",
    "description": "Python or C++ for your ESP32 or Raspberry Pi Pico? How MicroPython works, the REPL, speed, memory and libraries compared, and which one is right for you.\n\nChapters:\n0:00 Intro\n0:16 What is MicroPython?\n0:41 Same task, two languages\n1:11 The REPL\n1:30 Speed\n1:54 Comparison\n2:12 Which one for you?\n2:32 Getting started\n2:50 Libraries\n3:13 Best of both\n3:34 Outro\n\nSources: micropython.org documentatio",
-   "views": 26,
+   "views": 37,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=UNZwHvIfF-k",
@@ -91,7 +113,7 @@
    "title": "ESP32-CAM: A WiFi Camera for a Few Dollars (Setup & Pitfalls)",
    "published": "2026-12-14T15:00:15+00:00",
    "description": "What's on the ESP32-CAM, how to upload code without a USB port, the CameraWebServer example, the power problem that causes restarts, project ideas and limits.\n\nChapters:\n0:00 Intro\n0:14 What's on it\n0:33 The USB problem\n0:58 Setup\n1:33 Trap 2: power\n1:53 Project ideas\n2:06 Limits\n2:29 Privacy\n2:44 Time-lapse to SD\n3:05 Free pins\n3:29 Outro\n\nSources: Espressif arduino-esp32 CameraWebServer example;",
-   "views": 39,
+   "views": 41,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=Ct5uEf82Agw",
@@ -118,28 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/mXWm5ycqN3I",
    "thumb": "assets/yt/mXWm5ycqN3I.webp"
-  },
-  {
-   "id": "A_GVtA7veE0",
-   "title": "Electronics Basics Every Maker Needs (Ohm's Law Made Easy)",
-   "published": "2026-12-13T15:00:04+00:00",
-   "description": "Voltage, current, resistance, Ohm's law, the LED resistor calculation, power, series vs parallel, protecting your pins and pull-up resistors, explained simply for Arduino and ESP32 makers.\n\nChapters:\n0:00 Intro\n0:14 Voltage, current, resistance\n0:37 Ohm's law\n0:52 The LED resistor\n1:26 Power\n1:46 Series vs parallel\n2:06 Protect your pins\n2:32 Pull-up resistors\n2:56 The tools you need\n3:17 Using a ",
-   "views": 43,
-   "likes": 1,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=A_GVtA7veE0",
-   "thumb": "assets/yt/A_GVtA7veE0.webp"
-  },
-  {
-   "id": "l88ZdH6nDsY",
-   "title": "Bitcoin Addresses That Spell Words ✨ #shorts",
-   "published": "2026-12-13T11:00:32+00:00",
-   "description": "Vanity addresses are generated until the address starts with chosen letters. Each extra letter is about 58× harder. Only make keys yourself, offline.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto",
-   "views": 35,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/l88ZdH6nDsY",
-   "thumb": "assets/yt/l88ZdH6nDsY.webp"
   }
  ]
 }
