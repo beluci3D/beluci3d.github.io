@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T19:21:07.899Z",
+ "updatedAt": "2026-12-21T00:24:29.157Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -25,7 +25,7 @@
    "title": "Your Slicer Has an Iron 🔥 #shorts",
    "published": "2026-12-20T11:00:23+00:00",
    "description": "Ironing makes the top surface of your 3D prints smooth by running the hot nozzle over it one more time. #3dprinting #shorts #slicer",
-   "views": 4,
+   "views": 7,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/9v3ARLy0PAM",
@@ -69,7 +69,7 @@
    "title": "How to Power ESP32 & Arduino Projects (USB, Battery, Solar)",
    "published": "2026-12-16T15:00:35+00:00",
    "description": "USB, VIN, 9 V vs AA vs 18650, lithium cells and chargers, LDO vs buck converter, how long a battery lasts, the power bank trap, solar and battery safety.\n\nChapters:\n0:00 Intro\n0:17 USB & pins\n0:42 Battery options\n1:13 Lithium cells\n1:43 LDO vs buck\n2:08 How long will it last?\n2:33 Power bank trap\n2:53 Solar\n3:13 Battery safety\n3:31 Measure your current\n3:55 Capacitors\n4:17 Outro\n\nSources: Battery ",
-   "views": 22,
+   "views": 23,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=MjHzhJwF4nM",
@@ -91,7 +91,7 @@
    "title": "ESP32-CAM: A WiFi Camera for a Few Dollars (Setup & Pitfalls)",
    "published": "2026-12-14T15:00:15+00:00",
    "description": "What's on the ESP32-CAM, how to upload code without a USB port, the CameraWebServer example, the power problem that causes restarts, project ideas and limits.\n\nChapters:\n0:00 Intro\n0:14 What's on it\n0:33 The USB problem\n0:58 Setup\n1:33 Trap 2: power\n1:53 Project ideas\n2:06 Limits\n2:29 Privacy\n2:44 Time-lapse to SD\n3:05 Free pins\n3:29 Outro\n\nSources: Espressif arduino-esp32 CameraWebServer example;",
-   "views": 35,
+   "views": 37,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=Ct5uEf82Agw",
