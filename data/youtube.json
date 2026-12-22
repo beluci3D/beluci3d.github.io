@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T10:16:39.135Z",
+ "updatedAt": "2026-12-22T19:21:35.187Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -9,6 +9,28 @@
   "videoCount": "150"
  },
  "videos": [
+  {
+   "id": "ftdAmowakLA",
+   "title": "How to Print PETG Perfectly (Settings & Fixes)",
+   "published": "2026-12-22T15:00:28+00:00",
+   "description": "PETG is tough, heat resistant and great outdoors, but it strings and sticks too well. Temperatures, build plate, first layer, cooling, drying, stringing, supports and a cheat sheet.\n\nChapters:\n0:00 Intro\n0:15 Why PETG?\n0:42 Temperatures\n1:06 The bed problem\n1:29 First layer\n1:54 Cooling\n2:14 Dry it\n2:33 Stop the stringing\n2:55 Speed\n3:13 Blobs on the nozzle\n3:30 Supports\n3:53 Cheat sheet\n\nSources:",
+   "views": 1,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=ftdAmowakLA",
+   "thumb": "assets/yt/ftdAmowakLA.webp"
+  },
+  {
+   "id": "SqUP8mwspKo",
+   "title": "Print a Vase With ONE Single Line 🏺 #shorts",
+   "published": "2026-12-22T11:00:20+00:00",
+   "description": "Vase mode prints the whole object as one continuous spiral. No seam, no layer changes, super fast. #shorts",
+   "views": 229,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/SqUP8mwspKo",
+   "thumb": "assets/yt/SqUP8mwspKo.webp"
+  },
   {
    "id": "4E8vdOgdMOI",
    "title": "Bitcoin vs Ethereum: What's the Real Difference?",
@@ -25,7 +47,7 @@
    "title": "This Infill Pattern Comes From Nature 🌿 #shorts",
    "published": "2026-12-21T11:00:04+00:00",
    "description": "Gyroid infill is a shape found in butterfly wings. It's strong in every direction and prints smoothly. #shorts",
-   "views": 115,
+   "views": 122,
    "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/-fV1vXlX99U",
@@ -36,7 +58,7 @@
    "title": "Stablecoins Explained: How Can Crypto Always Be $1?",
    "published": "2026-12-20T15:00:34+00:00",
    "description": "Fiat-backed (USDT, USDC), crypto-backed (DAI) and algorithmic stablecoins, what happened to TerraUSD, the USDC depeg, regulation and the risks. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 What is a stablecoin?\n0:38 Type 1: fiat-backed\n1:02 Type 2: crypto-backed\n1:25 Type 3: algorithmic\n1:45 Even big ones can wobble\n2:08 Why people use them\n2:24 Regulation\n2:48 Risks\n3:09 How to buy & send\n3:3",
-   "views": 4,
+   "views": 2,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=_fQVxSOaEh0",
@@ -102,7 +124,7 @@
    "title": "MicroPython vs Arduino C++: Which Should You Learn?",
    "published": "2026-12-15T15:00:23+00:00",
    "description": "Python or C++ for your ESP32 or Raspberry Pi Pico? How MicroPython works, the REPL, speed, memory and libraries compared, and which one is right for you.\n\nChapters:\n0:00 Intro\n0:16 What is MicroPython?\n0:41 Same task, two languages\n1:11 The REPL\n1:30 Speed\n1:54 Comparison\n2:12 Which one for you?\n2:32 Getting started\n2:50 Libraries\n3:13 Best of both\n3:34 Outro\n\nSources: micropython.org documentatio",
-   "views": 53,
+   "views": 55,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=UNZwHvIfF-k",
@@ -113,33 +135,11 @@
    "title": "ESP32-CAM: A WiFi Camera for a Few Dollars (Setup & Pitfalls)",
    "published": "2026-12-14T15:00:15+00:00",
    "description": "What's on the ESP32-CAM, how to upload code without a USB port, the CameraWebServer example, the power problem that causes restarts, project ideas and limits.\n\nChapters:\n0:00 Intro\n0:14 What's on it\n0:33 The USB problem\n0:58 Setup\n1:33 Trap 2: power\n1:53 Project ideas\n2:06 Limits\n2:29 Privacy\n2:44 Time-lapse to SD\n3:05 Free pins\n3:29 Outro\n\nSources: Espressif arduino-esp32 CameraWebServer example;",
-   "views": 43,
+   "views": 46,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=Ct5uEf82Agw",
    "thumb": "assets/yt/Ct5uEf82Agw.webp"
-  },
-  {
-   "id": "2gv4Tx9YVL8",
-   "title": "Satoshi's Last Message ✉️ #shorts",
-   "published": "2026-12-14T11:00:23+00:00",
-   "description": "In April 2011 Satoshi Nakamoto wrote: \"I've moved on to other things.\" Then silence. Who do you think Satoshi is?\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #satoshi",
-   "views": 81,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/2gv4Tx9YVL8",
-   "thumb": "assets/yt/2gv4Tx9YVL8.webp"
-  },
-  {
-   "id": "mXWm5ycqN3I",
-   "title": "This Address Eats Bitcoin 🔥 #shorts",
-   "published": "2026-12-13T17:00:00+00:00",
-   "description": "Burn addresses are valid but have no known private key, so coins sent there are locked forever. Always double-check addresses.\n\nFollow Beluci for microcontrollers, 3D printing & crypto.\n\n#shorts #bitcoin #crypto",
-   "views": 4,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/mXWm5ycqN3I",
-   "thumb": "assets/yt/mXWm5ycqN3I.webp"
   }
  ]
 }
