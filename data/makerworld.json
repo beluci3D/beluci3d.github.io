@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T02:41:14.848Z",
+ "updatedAt": "2026-12-22T10:16:39.177Z",
  "profile": {
   "uid": "3937368763",
   "handle": "beluci",
@@ -10,9 +10,9 @@
  },
  "totals": {
   "models": 8,
-  "downloads": 370,
+  "downloads": 371,
   "likes": 88,
-  "prints": 221
+  "prints": 222
  },
  "models": [
   {
@@ -46,8 +46,8 @@
    "url": "https://makerworld.com/en/models/3035529-custom-shim-spacer-plate-fully-parametric",
    "cover": "https://makerworld.bblmw.com/makerworld/model/USce147a5b0893e5/design/49ac18706f9891e5.png",
    "likes": 8,
-   "downloads": 46,
-   "prints": 35,
+   "downloads": 47,
+   "prints": 36,
    "collects": 33,
    "comments": 1,
    "boosts": 0,
