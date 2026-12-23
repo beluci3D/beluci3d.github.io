@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T10:05:03.438Z",
+ "updatedAt": "2026-12-23T19:00:35.527Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,11 +10,33 @@
  },
  "videos": [
   {
+   "id": "bAASESJX794",
+   "title": "How to Print TPU Flexible Filament (Without Tangles)",
+   "published": "2026-12-23T15:00:13+00:00",
+   "description": "Phone cases, feet, gaskets and tires: how to print TPU. Shore hardness, direct drive vs Bowden, speed, retraction, starting settings, drying and how infill changes softness.\n\nChapters:\n0:00 Intro\n0:14 What is TPU?\n0:36 Direct drive vs Bowden\n1:00 Go slow\n1:18 Retraction\n1:34 Starting settings\n1:48 Bed adhesion\n2:07 Dry it\n2:25 Infill sets the feel\n2:42 What to print\n2:55 Troubleshooting\n3:13 Desig",
+   "views": 0,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=bAASESJX794",
+   "thumb": "assets/yt/bAASESJX794.webp"
+  },
+  {
+   "id": "SOdKA78RzNI",
+   "title": "Why the Bottom of Your Print Bulges 🐘 #shorts",
+   "published": "2026-12-23T11:00:31+00:00",
+   "description": "That lip at the bottom of your print is called elephant's foot. Here are the quick fixes. #shorts",
+   "views": 15,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/SOdKA78RzNI",
+   "thumb": "assets/yt/SOdKA78RzNI.webp"
+  },
+  {
    "id": "ftdAmowakLA",
    "title": "How to Print PETG Perfectly (Settings & Fixes)",
    "published": "2026-12-22T15:00:28+00:00",
    "description": "PETG is tough, heat resistant and great outdoors, but it strings and sticks too well. Temperatures, build plate, first layer, cooling, drying, stringing, supports and a cheat sheet.\n\nChapters:\n0:00 Intro\n0:15 Why PETG?\n0:42 Temperatures\n1:06 The bed problem\n1:29 First layer\n1:54 Cooling\n2:14 Dry it\n2:33 Stop the stringing\n2:55 Speed\n3:13 Blobs on the nozzle\n3:30 Supports\n3:53 Cheat sheet\n\nSources:",
-   "views": 17,
+   "views": 33,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=ftdAmowakLA",
@@ -25,7 +47,7 @@
    "title": "Print a Vase With ONE Single Line 🏺 #shorts",
    "published": "2026-12-22T11:00:20+00:00",
    "description": "Vase mode prints the whole object as one continuous spiral. No seam, no layer changes, super fast. #shorts",
-   "views": 229,
+   "views": 225,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/SqUP8mwspKo",
@@ -91,7 +113,7 @@
    "title": "UART vs I2C vs SPI Explained Simply",
    "published": "2026-12-18T15:00:02+00:00",
    "description": "How UART, I2C and SPI work, which wires they need, why I2C uses addresses, why SPI is fastest, voltage levels and how to tell which one a module uses.\n\nChapters:\n0:00 Intro\n0:15 Why protocols?\n0:31 UART\n1:02 I2C\n1:34 I2C tip\n1:52 SPI\n2:16 Comparison\n2:32 Voltage levels\n2:54 How to tell\n3:12 Debugging tips\n3:32 Other protocols\n3:54 Outro\n\nSources: NXP I2C-bus specification (UM10204); module datashe",
-   "views": 7,
+   "views": 10,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=L5nfDo2aGiE",
@@ -113,33 +135,11 @@
    "title": "How to Power ESP32 & Arduino Projects (USB, Battery, Solar)",
    "published": "2026-12-16T15:00:35+00:00",
    "description": "USB, VIN, 9 V vs AA vs 18650, lithium cells and chargers, LDO vs buck converter, how long a battery lasts, the power bank trap, solar and battery safety.\n\nChapters:\n0:00 Intro\n0:17 USB & pins\n0:42 Battery options\n1:13 Lithium cells\n1:43 LDO vs buck\n2:08 How long will it last?\n2:33 Power bank trap\n2:53 Solar\n3:13 Battery safety\n3:31 Measure your current\n3:55 Capacitors\n4:17 Outro\n\nSources: Battery ",
-   "views": 33,
+   "views": 36,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=MjHzhJwF4nM",
    "thumb": "assets/yt/MjHzhJwF4nM.webp"
-  },
-  {
-   "id": "UNZwHvIfF-k",
-   "title": "MicroPython vs Arduino C++: Which Should You Learn?",
-   "published": "2026-12-15T15:00:23+00:00",
-   "description": "Python or C++ for your ESP32 or Raspberry Pi Pico? How MicroPython works, the REPL, speed, memory and libraries compared, and which one is right for you.\n\nChapters:\n0:00 Intro\n0:16 What is MicroPython?\n0:41 Same task, two languages\n1:11 The REPL\n1:30 Speed\n1:54 Comparison\n2:12 Which one for you?\n2:32 Getting started\n2:50 Libraries\n3:13 Best of both\n3:34 Outro\n\nSources: micropython.org documentatio",
-   "views": 63,
-   "likes": 0,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=UNZwHvIfF-k",
-   "thumb": "assets/yt/UNZwHvIfF-k.webp"
-  },
-  {
-   "id": "Ct5uEf82Agw",
-   "title": "ESP32-CAM: A WiFi Camera for a Few Dollars (Setup & Pitfalls)",
-   "published": "2026-12-14T15:00:15+00:00",
-   "description": "What's on the ESP32-CAM, how to upload code without a USB port, the CameraWebServer example, the power problem that causes restarts, project ideas and limits.\n\nChapters:\n0:00 Intro\n0:14 What's on it\n0:33 The USB problem\n0:58 Setup\n1:33 Trap 2: power\n1:53 Project ideas\n2:06 Limits\n2:29 Privacy\n2:44 Time-lapse to SD\n3:05 Free pins\n3:29 Outro\n\nSources: Espressif arduino-esp32 CameraWebServer example;",
-   "views": 53,
-   "likes": 1,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=Ct5uEf82Agw",
-   "thumb": "assets/yt/Ct5uEf82Agw.webp"
   }
  ]
 }
