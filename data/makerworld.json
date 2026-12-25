@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T10:36:56.779Z",
+ "updatedAt": "2026-12-25T18:44:15.457Z",
  "profile": {
   "uid": "3937368763",
   "handle": "beluci",
@@ -10,9 +10,9 @@
  },
  "totals": {
   "models": 8,
-  "downloads": 373,
+  "downloads": 374,
   "likes": 88,
-  "prints": 223
+  "prints": 224
  },
  "models": [
   {
@@ -195,8 +195,8 @@
    "url": "https://makerworld.com/en/models/1317644-philips-sonicare-gunk-stopper",
    "cover": "https://makerworld.bblmw.com/makerworld/model/USf734122a1096c2/design/600a81dcd8bd31d0.png",
    "likes": 4,
-   "downloads": 51,
-   "prints": 40,
+   "downloads": 52,
+   "prints": 41,
    "collects": 58,
    "comments": 0,
    "boosts": 0,

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T10:36:56.379Z",
+ "updatedAt": "2026-12-25T18:44:15.536Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,11 +10,33 @@
  },
  "videos": [
   {
+   "id": "1_bY8yhCA64",
+   "title": "How to Choose a 3D Printer: What Really Matters",
+   "published": "2026-12-25T15:00:16+00:00",
+   "description": "Bed slinger or CoreXY, auto bed leveling, direct drive, enclosure, build volume, multicolor and open vs closed systems. What matters when buying a 3D printer, and what to ignore.\n\nChapters:\n0:00 Intro\n0:13 Bed slinger vs CoreXY\n0:37 Auto bed leveling\n0:55 Direct drive\n1:10 Enclosure\n1:30 Build volume\n1:50 Multicolor\n2:10 Open vs closed\n2:31 What to ignore\n2:49 What really matters\n3:05 Checklist\n3:",
+   "views": 2,
+   "likes": 1,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=1_bY8yhCA64",
+   "thumb": "assets/yt/1_bY8yhCA64.webp"
+  },
+  {
+   "id": "_T4Q6QrFu_Q",
+   "title": "The Mouse Ears Trick Against Warping 🐭 #shorts",
+   "published": "2026-12-25T11:00:15+00:00",
+   "description": "Instead of a full brim, add small discs at the corners. Same anti-warp effect, way less cleanup. #shorts",
+   "views": 0,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/_T4Q6QrFu_Q",
+   "thumb": "assets/yt/_T4Q6QrFu_Q.webp"
+  },
+  {
    "id": "rVFc27CAnLc",
    "title": "The 10 Slicer Settings That Matter Most (Beginner Guide)",
    "published": "2026-12-24T15:00:13+00:00",
    "description": "Layer height, walls, top layers, infill, temperature, speed, retraction, cooling, supports, brim and seam. The 10 slicer settings that really matter, with starting values.\n\nChapters:\n0:00 Intro\n0:11 1 · Layer height\n0:35 2 · Walls\n0:49 3 · Top & bottom layers\n1:06 4 · Infill\n1:23 5 · Temperature\n1:39 6 · Speed\n1:54 7 · Retraction\n2:14 8 · Cooling\n2:31 9 · Supports\n2:48 10 · Brim & seam\n3:07 Cheat ",
-   "views": 12,
+   "views": 15,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=rVFc27CAnLc",
@@ -25,7 +47,7 @@
    "title": "Your Printer Is Popping? 💧 #shorts",
    "published": "2026-12-24T11:00:26+00:00",
    "description": "Popping and crackling sounds while printing usually mean wet filament. Here's what to do. #shorts",
-   "views": 54,
+   "views": 60,
    "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/XhV3kURA7R8",
@@ -36,7 +58,7 @@
    "title": "How to Print TPU Flexible Filament (Without Tangles)",
    "published": "2026-12-23T15:00:13+00:00",
    "description": "Phone cases, feet, gaskets and tires: how to print TPU. Shore hardness, direct drive vs Bowden, speed, retraction, starting settings, drying and how infill changes softness.\n\nChapters:\n0:00 Intro\n0:14 What is TPU?\n0:36 Direct drive vs Bowden\n1:00 Go slow\n1:18 Retraction\n1:34 Starting settings\n1:48 Bed adhesion\n2:07 Dry it\n2:25 Infill sets the feel\n2:42 What to print\n2:55 Troubleshooting\n3:13 Desig",
-   "views": 13,
+   "views": 16,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=bAASESJX794",
@@ -47,7 +69,7 @@
    "title": "Why the Bottom of Your Print Bulges 🐘 #shorts",
    "published": "2026-12-23T11:00:31+00:00",
    "description": "That lip at the bottom of your print is called elephant's foot. Here are the quick fixes. #shorts",
-   "views": 17,
+   "views": 18,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/SOdKA78RzNI",
@@ -58,7 +80,7 @@
    "title": "How to Print PETG Perfectly (Settings & Fixes)",
    "published": "2026-12-22T15:00:28+00:00",
    "description": "PETG is tough, heat resistant and great outdoors, but it strings and sticks too well. Temperatures, build plate, first layer, cooling, drying, stringing, supports and a cheat sheet.\n\nChapters:\n0:00 Intro\n0:15 Why PETG?\n0:42 Temperatures\n1:06 The bed problem\n1:29 First layer\n1:54 Cooling\n2:14 Dry it\n2:33 Stop the stringing\n2:55 Speed\n3:13 Blobs on the nozzle\n3:30 Supports\n3:53 Cheat sheet\n\nSources:",
-   "views": 89,
+   "views": 98,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=ftdAmowakLA",
@@ -118,28 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/9v3ARLy0PAM",
    "thumb": "assets/yt/9v3ARLy0PAM.webp"
-  },
-  {
-   "id": "MTkeF6RazqE",
-   "title": "Proof of Work vs Proof of Stake Explained Simply",
-   "published": "2026-12-19T15:00:05+00:00",
-   "description": "How Bitcoin's proof of work and Ethereum's proof of stake keep a blockchain honest, why The Merge cut energy use by ~99.95 %, and the trade-offs. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 The problem\n0:38 Proof of Work\n0:59 Why PoW is secure\n1:17 Proof of Stake\n1:43 Energy\n2:01 Trade-offs\n2:27 Comparison\n2:39 What it means for you\n3:00 Where it came from\n3:27 Other coins\n3:47 Outro\n\nSources",
-   "views": 3,
-   "likes": 0,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=MTkeF6RazqE",
-   "thumb": "assets/yt/MTkeF6RazqE.webp"
-  },
-  {
-   "id": "L5nfDo2aGiE",
-   "title": "UART vs I2C vs SPI Explained Simply",
-   "published": "2026-12-18T15:00:02+00:00",
-   "description": "How UART, I2C and SPI work, which wires they need, why I2C uses addresses, why SPI is fastest, voltage levels and how to tell which one a module uses.\n\nChapters:\n0:00 Intro\n0:15 Why protocols?\n0:31 UART\n1:02 I2C\n1:34 I2C tip\n1:52 SPI\n2:16 Comparison\n2:32 Voltage levels\n2:54 How to tell\n3:12 Debugging tips\n3:32 Other protocols\n3:54 Outro\n\nSources: NXP I2C-bus specification (UM10204); module datashe",
-   "views": 10,
-   "likes": 0,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=L5nfDo2aGiE",
-   "thumb": "assets/yt/L5nfDo2aGiE.webp"
   }
  ]
 }
