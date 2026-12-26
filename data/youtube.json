@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:02:59.269Z",
+ "updatedAt": "2026-12-26T17:41:27.309Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,11 +10,33 @@
  },
  "videos": [
   {
+   "id": "6auQgL36Uyk",
+   "title": "Why Your 3D Prints Don't Fit (and How to Fix It)",
+   "published": "2026-12-26T15:00:26+00:00",
+   "description": "Holes too small, elephant's foot, shrinkage, belts and flow: why 3D printed parts come out the wrong size, the 20 mm cube test and how to get perfect fits.\n\nChapters:\n0:00 Intro\n0:13 Why it happens\n0:27 Holes print small\n0:45 Fix the holes\n1:04 Elephant's foot\n1:19 Fix elephant's foot\n1:38 Shrinkage\n1:56 Calibration cube\n2:21 Belts\n2:38 Flow\n2:55 Tolerance test\n3:15 Design for fit\n3:34 Cheat sheet",
+   "views": 1,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=6auQgL36Uyk",
+   "thumb": "assets/yt/6auQgL36Uyk.webp"
+  },
+  {
+   "id": "_TjIahwoUOg",
+   "title": "This Nozzle Prints Up to 2x Faster ⚡ #shorts",
+   "published": "2026-12-26T11:00:28+00:00",
+   "description": "A 0.6 mm nozzle can print functional parts much faster and often stronger than the stock 0.4 mm. #shorts",
+   "views": 247,
+   "likes": 2,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/_TjIahwoUOg",
+   "thumb": "assets/yt/_TjIahwoUOg.webp"
+  },
+  {
    "id": "1_bY8yhCA64",
    "title": "How to Choose a 3D Printer: What Really Matters",
    "published": "2026-12-25T15:00:16+00:00",
    "description": "Bed slinger or CoreXY, auto bed leveling, direct drive, enclosure, build volume, multicolor and open vs closed systems. What matters when buying a 3D printer, and what to ignore.\n\nChapters:\n0:00 Intro\n0:13 Bed slinger vs CoreXY\n0:37 Auto bed leveling\n0:55 Direct drive\n1:10 Enclosure\n1:30 Build volume\n1:50 Multicolor\n2:10 Open vs closed\n2:31 What to ignore\n2:49 What really matters\n3:05 Checklist\n3:",
-   "views": 11,
+   "views": 13,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=1_bY8yhCA64",
@@ -25,7 +47,7 @@
    "title": "The Mouse Ears Trick Against Warping 🐭 #shorts",
    "published": "2026-12-25T11:00:15+00:00",
    "description": "Instead of a full brim, add small discs at the corners. Same anti-warp effect, way less cleanup. #shorts",
-   "views": 6,
+   "views": 13,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/_T4Q6QrFu_Q",
@@ -36,7 +58,7 @@
    "title": "The 10 Slicer Settings That Matter Most (Beginner Guide)",
    "published": "2026-12-24T15:00:13+00:00",
    "description": "Layer height, walls, top layers, infill, temperature, speed, retraction, cooling, supports, brim and seam. The 10 slicer settings that really matter, with starting values.\n\nChapters:\n0:00 Intro\n0:11 1 · Layer height\n0:35 2 · Walls\n0:49 3 · Top & bottom layers\n1:06 4 · Infill\n1:23 5 · Temperature\n1:39 6 · Speed\n1:54 7 · Retraction\n2:14 8 · Cooling\n2:31 9 · Supports\n2:48 10 · Brim & seam\n3:07 Cheat ",
-   "views": 17,
+   "views": 16,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=rVFc27CAnLc",
@@ -47,7 +69,7 @@
    "title": "Your Printer Is Popping? 💧 #shorts",
    "published": "2026-12-24T11:00:26+00:00",
    "description": "Popping and crackling sounds while printing usually mean wet filament. Here's what to do. #shorts",
-   "views": 72,
+   "views": 74,
    "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/XhV3kURA7R8",
@@ -80,7 +102,7 @@
    "title": "How to Print PETG Perfectly (Settings & Fixes)",
    "published": "2026-12-22T15:00:28+00:00",
    "description": "PETG is tough, heat resistant and great outdoors, but it strings and sticks too well. Temperatures, build plate, first layer, cooling, drying, stringing, supports and a cheat sheet.\n\nChapters:\n0:00 Intro\n0:15 Why PETG?\n0:42 Temperatures\n1:06 The bed problem\n1:29 First layer\n1:54 Cooling\n2:14 Dry it\n2:33 Stop the stringing\n2:55 Speed\n3:13 Blobs on the nozzle\n3:30 Supports\n3:53 Cheat sheet\n\nSources:",
-   "views": 119,
+   "views": 124,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=ftdAmowakLA",
@@ -113,33 +135,11 @@
    "title": "This Infill Pattern Comes From Nature 🌿 #shorts",
    "published": "2026-12-21T11:00:04+00:00",
    "description": "Gyroid infill is a shape found in butterfly wings. It's strong in every direction and prints smoothly. #shorts",
-   "views": 128,
+   "views": 131,
    "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/-fV1vXlX99U",
    "thumb": "assets/yt/-fV1vXlX99U.webp"
-  },
-  {
-   "id": "_fQVxSOaEh0",
-   "title": "Stablecoins Explained: How Can Crypto Always Be $1?",
-   "published": "2026-12-20T15:00:34+00:00",
-   "description": "Fiat-backed (USDT, USDC), crypto-backed (DAI) and algorithmic stablecoins, what happened to TerraUSD, the USDC depeg, regulation and the risks. Not financial advice.\n\nChapters:\n0:00 Intro\n0:18 What is a stablecoin?\n0:38 Type 1: fiat-backed\n1:02 Type 2: crypto-backed\n1:25 Type 3: algorithmic\n1:45 Even big ones can wobble\n2:08 Why people use them\n2:24 Regulation\n2:48 Risks\n3:09 How to buy & send\n3:3",
-   "views": 6,
-   "likes": 0,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=_fQVxSOaEh0",
-   "thumb": "assets/yt/_fQVxSOaEh0.webp"
-  },
-  {
-   "id": "9v3ARLy0PAM",
-   "title": "Your Slicer Has an Iron 🔥 #shorts",
-   "published": "2026-12-20T11:00:23+00:00",
-   "description": "Ironing makes the top surface of your 3D prints smooth by running the hot nozzle over it one more time. #3dprinting #shorts #slicer",
-   "views": 8,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/9v3ARLy0PAM",
-   "thumb": "assets/yt/9v3ARLy0PAM.webp"
   }
  ]
 }
