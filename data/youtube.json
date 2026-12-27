@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T13:21:08.504Z",
+ "updatedAt": "2026-12-27T19:49:24.509Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,12 +10,23 @@
  },
  "videos": [
   {
+   "id": "PKR-f8RDhwM",
+   "title": "ESP32 Web Server: Control Anything From Your Phone",
+   "published": "2026-12-27T15:00:23+00:00",
+   "description": "Turn an ESP32 into a web server: station vs access point mode, how requests work, the code, live sensor values, mDNS names, files in flash and security tips.\n\nChapters:\n0:00 Intro\n0:16 What it is\n0:36 Two WiFi modes\n1:02 How it works\n1:27 The code\n1:37 Don't forget the loop\n1:59 Show sensor values\n2:17 Easy addresses\n2:37 Pages in flash\n2:57 Project ideas\n3:10 Security\n3:34 Outro\n\nSources: Espress",
+   "views": 0,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=PKR-f8RDhwM",
+   "thumb": "assets/yt/PKR-f8RDhwM.webp"
+  },
+  {
    "id": "4DlcGui6e-E",
    "title": "Stop Adding Infill. Do This Instead 💪 #shorts",
    "published": "2026-12-27T11:00:20+00:00",
    "description": "For stronger 3D prints, adding walls usually beats adding infill - and it's faster. #shorts",
-   "views": 12,
-   "likes": 0,
+   "views": 89,
+   "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/4DlcGui6e-E",
    "thumb": "assets/yt/4DlcGui6e-E.webp"
@@ -25,7 +36,7 @@
    "title": "Why Your 3D Prints Don't Fit (and How to Fix It)",
    "published": "2026-12-26T15:00:26+00:00",
    "description": "Holes too small, elephant's foot, shrinkage, belts and flow: why 3D printed parts come out the wrong size, the 20 mm cube test and how to get perfect fits.\n\nChapters:\n0:00 Intro\n0:13 Why it happens\n0:27 Holes print small\n0:45 Fix the holes\n1:04 Elephant's foot\n1:19 Fix elephant's foot\n1:38 Shrinkage\n1:56 Calibration cube\n2:21 Belts\n2:38 Flow\n2:55 Tolerance test\n3:15 Design for fit\n3:34 Cheat sheet",
-   "views": 14,
+   "views": 18,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=6auQgL36Uyk",
@@ -36,7 +47,7 @@
    "title": "This Nozzle Prints Up to 2x Faster ⚡ #shorts",
    "published": "2026-12-26T11:00:28+00:00",
    "description": "A 0.6 mm nozzle can print functional parts much faster and often stronger than the stock 0.4 mm. #shorts",
-   "views": 289,
+   "views": 391,
    "likes": 2,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/_TjIahwoUOg",
@@ -91,7 +102,7 @@
    "title": "How to Print TPU Flexible Filament (Without Tangles)",
    "published": "2026-12-23T15:00:13+00:00",
    "description": "Phone cases, feet, gaskets and tires: how to print TPU. Shore hardness, direct drive vs Bowden, speed, retraction, starting settings, drying and how infill changes softness.\n\nChapters:\n0:00 Intro\n0:14 What is TPU?\n0:36 Direct drive vs Bowden\n1:00 Go slow\n1:18 Retraction\n1:34 Starting settings\n1:48 Bed adhesion\n2:07 Dry it\n2:25 Infill sets the feel\n2:42 What to print\n2:55 Troubleshooting\n3:13 Desig",
-   "views": 27,
+   "views": 29,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=bAASESJX794",
@@ -113,7 +124,7 @@
    "title": "How to Print PETG Perfectly (Settings & Fixes)",
    "published": "2026-12-22T15:00:28+00:00",
    "description": "PETG is tough, heat resistant and great outdoors, but it strings and sticks too well. Temperatures, build plate, first layer, cooling, drying, stringing, supports and a cheat sheet.\n\nChapters:\n0:00 Intro\n0:15 Why PETG?\n0:42 Temperatures\n1:06 The bed problem\n1:29 First layer\n1:54 Cooling\n2:14 Dry it\n2:33 Stop the stringing\n2:55 Speed\n3:13 Blobs on the nozzle\n3:30 Supports\n3:53 Cheat sheet\n\nSources:",
-   "views": 139,
+   "views": 140,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=ftdAmowakLA",
@@ -129,17 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/SqUP8mwspKo",
    "thumb": "assets/yt/SqUP8mwspKo.webp"
-  },
-  {
-   "id": "4E8vdOgdMOI",
-   "title": "Bitcoin vs Ethereum: What's the Real Difference?",
-   "published": "2026-12-21T15:00:12+00:00",
-   "description": "Goals, supply, smart contracts, proof of work vs proof of stake, block times, fees and layer 2: Bitcoin and Ethereum compared simply. Not financial advice.\n\nChapters:\n0:00 Intro\n0:14 Different goals\n0:37 Supply\n1:02 Smart contracts\n1:24 Side by side\n1:43 Fees & layer 2\n2:04 The story\n2:25 Small units\n2:42 Before you buy\n2:59 Wallets & addresses\n3:22 How they change\n3:47 Outro\n\nSources: Bitcoin whi",
-   "views": 6,
-   "likes": 0,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=4E8vdOgdMOI",
-   "thumb": "assets/yt/4E8vdOgdMOI.webp"
   }
  ]
 }
