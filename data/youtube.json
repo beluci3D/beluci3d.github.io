@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T23:41:03.579Z",
+ "updatedAt": "2026-12-30T17:02:09.322Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,12 +10,34 @@
  },
  "videos": [
   {
+   "id": "U2wZw34_Cyg",
+   "title": "How to Solder for Beginners (Step by Step)",
+   "published": "2026-12-30T15:00:30+00:00",
+   "description": "Tools, leaded vs lead-free solder, temperature, tinning the tip, the 3-second technique, good vs bad joints, beginner mistakes, fixing mistakes and safety.\n\nChapters:\n0:00 Intro\n0:14 What you need\n0:32 Leaded vs lead-free\n0:54 Temperature\n1:11 Tin the tip\n1:26 How to solder a joint\n1:45 Good vs bad joints\n2:02 Beginner mistakes\n2:23 Fixing mistakes\n2:42 Safety\n3:03 Your first project\n3:20 Outro\n\nS",
+   "views": 0,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=U2wZw34_Cyg",
+   "thumb": "assets/yt/U2wZw34_Cyg.webp"
+  },
+  {
+   "id": "QQXut1RLWdQ",
+   "title": "The Cheapest Bed Adhesion Fix 🧼 #shorts",
+   "published": "2026-12-30T11:00:36+00:00",
+   "description": "Prints not sticking? Wash your PEI plate with dish soap and water. Fingerprints are the enemy. #shorts",
+   "views": 8,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/QQXut1RLWdQ",
+   "thumb": "assets/yt/QQXut1RLWdQ.webp"
+  },
+  {
    "id": "S8L9mGu2Bg8",
    "title": "MQTT Explained: How Smart Home Devices Talk",
    "published": "2026-12-29T15:00:06+00:00",
    "description": "Publish and subscribe, brokers, topics and wildcards, Mosquitto, ESP32 code, QoS, retained messages, last will, Home Assistant discovery and security.\n\nChapters:\n0:00 Intro\n0:14 The big idea\n0:31 How a message travels\n0:53 Topics\n1:15 The broker\n1:33 ESP32 code\n1:43 Receiving commands\n2:01 Quality of service\n2:24 Retained messages\n2:46 Home Assistant\n3:02 Security\n3:19 Outro\n\nSources: mqtt.org; Ec",
-   "views": 1,
-   "likes": 0,
+   "views": 7,
+   "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=S8L9mGu2Bg8",
    "thumb": "assets/yt/S8L9mGu2Bg8.webp"
@@ -25,7 +47,7 @@
    "title": "I Baked My 3D Print 🔥 #shorts",
    "published": "2026-12-29T11:00:07+00:00",
    "description": "Annealing PLA in an oven makes it much more heat resistant - but it shrinks. #shorts",
-   "views": 146,
+   "views": 248,
    "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/srccJnumgdo",
@@ -36,7 +58,7 @@
    "title": "ESP32 Bluetooth (BLE) Explained Simply",
    "published": "2026-12-28T15:00:15+00:00",
    "description": "Bluetooth Classic vs BLE, which ESP32 supports what, server and client, services and characteristics, notify, testing with your phone, Web Bluetooth, range and project ideas.\n\nChapters:\n0:00 Intro\n0:16 Classic vs BLE\n0:37 Which ESP32?\n1:00 Server and client\n1:23 Services & characteristics\n1:48 Use notify\n2:06 Test with your phone\n2:26 Web Bluetooth\n2:46 Range\n3:04 Project ideas\n3:22 BLE or WiFi?\n3",
-   "views": 14,
+   "views": 16,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=S7Cvy1ApfxI",
@@ -47,7 +69,7 @@
    "title": "Why Engineers Print Teardrop Holes 💧 #shorts",
    "published": "2026-12-28T11:00:27+00:00",
    "description": "Round horizontal holes sag at the top. Teardrop holes print perfectly without supports. #shorts",
-   "views": 42,
+   "views": 49,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/gFVpuSFYVVM",
@@ -58,7 +80,7 @@
    "title": "ESP32 Web Server: Control Anything From Your Phone",
    "published": "2026-12-27T15:00:23+00:00",
    "description": "Turn an ESP32 into a web server: station vs access point mode, how requests work, the code, live sensor values, mDNS names, files in flash and security tips.\n\nChapters:\n0:00 Intro\n0:16 What it is\n0:36 Two WiFi modes\n1:02 How it works\n1:27 The code\n1:37 Don't forget the loop\n1:59 Show sensor values\n2:17 Easy addresses\n2:37 Pages in flash\n2:57 Project ideas\n3:10 Security\n3:34 Outro\n\nSources: Espress",
-   "views": 16,
+   "views": 20,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=PKR-f8RDhwM",
@@ -80,7 +102,7 @@
    "title": "Why Your 3D Prints Don't Fit (and How to Fix It)",
    "published": "2026-12-26T15:00:26+00:00",
    "description": "Holes too small, elephant's foot, shrinkage, belts and flow: why 3D printed parts come out the wrong size, the 20 mm cube test and how to get perfect fits.\n\nChapters:\n0:00 Intro\n0:13 Why it happens\n0:27 Holes print small\n0:45 Fix the holes\n1:04 Elephant's foot\n1:19 Fix elephant's foot\n1:38 Shrinkage\n1:56 Calibration cube\n2:21 Belts\n2:38 Flow\n2:55 Tolerance test\n3:15 Design for fit\n3:34 Cheat sheet",
-   "views": 20,
+   "views": 23,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=6auQgL36Uyk",
@@ -102,7 +124,7 @@
    "title": "How to Choose a 3D Printer: What Really Matters",
    "published": "2026-12-25T15:00:16+00:00",
    "description": "Bed slinger or CoreXY, auto bed leveling, direct drive, enclosure, build volume, multicolor and open vs closed systems. What matters when buying a 3D printer, and what to ignore.\n\nChapters:\n0:00 Intro\n0:13 Bed slinger vs CoreXY\n0:37 Auto bed leveling\n0:55 Direct drive\n1:10 Enclosure\n1:30 Build volume\n1:50 Multicolor\n2:10 Open vs closed\n2:31 What to ignore\n2:49 What really matters\n3:05 Checklist\n3:",
-   "views": 22,
+   "views": 23,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=1_bY8yhCA64",
@@ -118,28 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/_T4Q6QrFu_Q",
    "thumb": "assets/yt/_T4Q6QrFu_Q.webp"
-  },
-  {
-   "id": "rVFc27CAnLc",
-   "title": "The 10 Slicer Settings That Matter Most (Beginner Guide)",
-   "published": "2026-12-24T15:00:13+00:00",
-   "description": "Layer height, walls, top layers, infill, temperature, speed, retraction, cooling, supports, brim and seam. The 10 slicer settings that really matter, with starting values.\n\nChapters:\n0:00 Intro\n0:11 1 · Layer height\n0:35 2 · Walls\n0:49 3 · Top & bottom layers\n1:06 4 · Infill\n1:23 5 · Temperature\n1:39 6 · Speed\n1:54 7 · Retraction\n2:14 8 · Cooling\n2:31 9 · Supports\n2:48 10 · Brim & seam\n3:07 Cheat ",
-   "views": 28,
-   "likes": 0,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=rVFc27CAnLc",
-   "thumb": "assets/yt/rVFc27CAnLc.webp"
-  },
-  {
-   "id": "XhV3kURA7R8",
-   "title": "Your Printer Is Popping? 💧 #shorts",
-   "published": "2026-12-24T11:00:26+00:00",
-   "description": "Popping and crackling sounds while printing usually mean wet filament. Here's what to do. #shorts",
-   "views": 77,
-   "likes": 1,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/XhV3kURA7R8",
-   "thumb": "assets/yt/XhV3kURA7R8.webp"
   }
  ]
 }
