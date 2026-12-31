@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T23:39:25.383Z",
+ "updatedAt": "2026-12-31T17:14:15.706Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,11 +10,33 @@
  },
  "videos": [
   {
+   "id": "wZfAGsaXlFo",
+   "title": "7 Useful Raspberry Pi Projects (That You'll Actually Use)",
+   "published": "2026-12-31T15:00:02+00:00",
+   "description": "Pi-hole, Home Assistant, retro gaming, Jellyfin media server, home cloud, OctoPrint/Klipper and a Bitcoin node, plus which Pi you need and how to avoid crashes.\n\nChapters:\n0:00 Intro\n0:12 1 · Pi-hole\n0:32 2 · Home Assistant\n0:54 3 · Retro gaming\n1:16 4 · Media server\n1:34 5 · Home cloud\n1:54 6 · 3D printer server\n2:10 7 · Bitcoin node\n2:30 Which Pi?\n2:46 Power & storage\n3:06 Combine them\n3:21 Runn",
+   "views": 0,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=wZfAGsaXlFo",
+   "thumb": "assets/yt/wZfAGsaXlFo.webp"
+  },
+  {
+   "id": "4m8usnO4vDU",
+   "title": "This Hinge Was Printed Already Assembled 🤯 #shorts",
+   "published": "2026-12-31T11:00:06+00:00",
+   "description": "Print-in-place hinges work thanks to a tiny gap. Around 0.3 mm is the sweet spot. #shorts",
+   "views": 44,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/4m8usnO4vDU",
+   "thumb": "assets/yt/4m8usnO4vDU.webp"
+  },
+  {
    "id": "U2wZw34_Cyg",
    "title": "How to Solder for Beginners (Step by Step)",
    "published": "2026-12-30T15:00:30+00:00",
    "description": "Tools, leaded vs lead-free solder, temperature, tinning the tip, the 3-second technique, good vs bad joints, beginner mistakes, fixing mistakes and safety.\n\nChapters:\n0:00 Intro\n0:14 What you need\n0:32 Leaded vs lead-free\n0:54 Temperature\n1:11 Tin the tip\n1:26 How to solder a joint\n1:45 Good vs bad joints\n2:02 Beginner mistakes\n2:23 Fixing mistakes\n2:42 Safety\n3:03 Your first project\n3:20 Outro\n\nS",
-   "views": 17,
+   "views": 38,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=U2wZw34_Cyg",
@@ -25,7 +47,7 @@
    "title": "The Cheapest Bed Adhesion Fix 🧼 #shorts",
    "published": "2026-12-30T11:00:36+00:00",
    "description": "Prints not sticking? Wash your PEI plate with dish soap and water. Fingerprints are the enemy. #shorts",
-   "views": 17,
+   "views": 28,
    "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/QQXut1RLWdQ",
@@ -47,7 +69,7 @@
    "title": "I Baked My 3D Print 🔥 #shorts",
    "published": "2026-12-29T11:00:07+00:00",
    "description": "Annealing PLA in an oven makes it much more heat resistant - but it shrinks. #shorts",
-   "views": 307,
+   "views": 376,
    "likes": 2,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/srccJnumgdo",
@@ -58,7 +80,7 @@
    "title": "ESP32 Bluetooth (BLE) Explained Simply",
    "published": "2026-12-28T15:00:15+00:00",
    "description": "Bluetooth Classic vs BLE, which ESP32 supports what, server and client, services and characteristics, notify, testing with your phone, Web Bluetooth, range and project ideas.\n\nChapters:\n0:00 Intro\n0:16 Classic vs BLE\n0:37 Which ESP32?\n1:00 Server and client\n1:23 Services & characteristics\n1:48 Use notify\n2:06 Test with your phone\n2:26 Web Bluetooth\n2:46 Range\n3:04 Project ideas\n3:22 BLE or WiFi?\n3",
-   "views": 22,
+   "views": 24,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=S7Cvy1ApfxI",
@@ -80,7 +102,7 @@
    "title": "ESP32 Web Server: Control Anything From Your Phone",
    "published": "2026-12-27T15:00:23+00:00",
    "description": "Turn an ESP32 into a web server: station vs access point mode, how requests work, the code, live sensor values, mDNS names, files in flash and security tips.\n\nChapters:\n0:00 Intro\n0:16 What it is\n0:36 Two WiFi modes\n1:02 How it works\n1:27 The code\n1:37 Don't forget the loop\n1:59 Show sensor values\n2:17 Easy addresses\n2:37 Pages in flash\n2:57 Project ideas\n3:10 Security\n3:34 Outro\n\nSources: Espress",
-   "views": 22,
+   "views": 26,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=PKR-f8RDhwM",
@@ -118,28 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/_TjIahwoUOg",
    "thumb": "assets/yt/_TjIahwoUOg.webp"
-  },
-  {
-   "id": "1_bY8yhCA64",
-   "title": "How to Choose a 3D Printer: What Really Matters",
-   "published": "2026-12-25T15:00:16+00:00",
-   "description": "Bed slinger or CoreXY, auto bed leveling, direct drive, enclosure, build volume, multicolor and open vs closed systems. What matters when buying a 3D printer, and what to ignore.\n\nChapters:\n0:00 Intro\n0:13 Bed slinger vs CoreXY\n0:37 Auto bed leveling\n0:55 Direct drive\n1:10 Enclosure\n1:30 Build volume\n1:50 Multicolor\n2:10 Open vs closed\n2:31 What to ignore\n2:49 What really matters\n3:05 Checklist\n3:",
-   "views": 23,
-   "likes": 1,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=1_bY8yhCA64",
-   "thumb": "assets/yt/1_bY8yhCA64.webp"
-  },
-  {
-   "id": "_T4Q6QrFu_Q",
-   "title": "The Mouse Ears Trick Against Warping 🐭 #shorts",
-   "published": "2026-12-25T11:00:15+00:00",
-   "description": "Instead of a full brim, add small discs at the corners. Same anti-warp effect, way less cleanup. #shorts",
-   "views": 22,
-   "likes": 0,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/_T4Q6QrFu_Q",
-   "thumb": "assets/yt/_T4Q6QrFu_Q.webp"
   }
  ]
 }
