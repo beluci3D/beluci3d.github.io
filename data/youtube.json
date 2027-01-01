@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:38:29.548Z",
+ "updatedAt": "2027-01-01T17:27:23.564Z",
  "channel": {
   "id": "UCKCNgGTK-LnKHSqhgwfvYyA",
   "handle": "Belutschy",
@@ -10,11 +10,33 @@
  },
  "videos": [
   {
+   "id": "RjtXDSsAbHo",
+   "title": "ESP32 / Arduino Not Working? 10 Fixes for Upload Problems",
+   "published": "2027-01-01T15:00:20+00:00",
+   "description": "Board not found, driver missing, wrong port, boot mode, brownout, garbage serial output, wrong pins, WiFi, library errors and Guru Meditation crashes, fixed.\n\nChapters:\n0:00 Intro\n0:14 1 · The cable\n0:33 2 · Missing driver\n0:53 3 · Wrong board or port\n1:11 4 · Boot mode\n1:26 5 · Brownout\n1:43 6 · Garbage in the monitor\n2:06 7 · Wrong pins\n2:25 8 · WiFi won't connect\n2:48 9 · Library errors\n3:09 10",
+   "views": 1,
+   "likes": 0,
+   "isShort": false,
+   "url": "https://www.youtube.com/watch?v=RjtXDSsAbHo",
+   "thumb": "assets/yt/RjtXDSsAbHo.webp"
+  },
+  {
+   "id": "IrxfND_z4g0",
+   "title": "A Photo Hidden in Plastic 💡 #shorts",
+   "published": "2027-01-01T11:00:36+00:00",
+   "description": "A lithophane hides a photo in the thickness of plastic. Light reveals it. #shorts",
+   "views": 39,
+   "likes": 0,
+   "isShort": true,
+   "url": "https://www.youtube.com/shorts/IrxfND_z4g0",
+   "thumb": "assets/yt/IrxfND_z4g0.webp"
+  },
+  {
    "id": "wZfAGsaXlFo",
    "title": "7 Useful Raspberry Pi Projects (That You'll Actually Use)",
    "published": "2026-12-31T15:00:02+00:00",
    "description": "Pi-hole, Home Assistant, retro gaming, Jellyfin media server, home cloud, OctoPrint/Klipper and a Bitcoin node, plus which Pi you need and how to avoid crashes.\n\nChapters:\n0:00 Intro\n0:12 1 · Pi-hole\n0:32 2 · Home Assistant\n0:54 3 · Retro gaming\n1:16 4 · Media server\n1:34 5 · Home cloud\n1:54 6 · 3D printer server\n2:10 7 · Bitcoin node\n2:30 Which Pi?\n2:46 Power & storage\n3:06 Combine them\n3:21 Runn",
-   "views": 2,
+   "views": 25,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=wZfAGsaXlFo",
@@ -25,7 +47,7 @@
    "title": "This Hinge Was Printed Already Assembled 🤯 #shorts",
    "published": "2026-12-31T11:00:06+00:00",
    "description": "Print-in-place hinges work thanks to a tiny gap. Around 0.3 mm is the sweet spot. #shorts",
-   "views": 56,
+   "views": 169,
    "likes": 0,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/4m8usnO4vDU",
@@ -36,8 +58,8 @@
    "title": "How to Solder for Beginners (Step by Step)",
    "published": "2026-12-30T15:00:30+00:00",
    "description": "Tools, leaded vs lead-free solder, temperature, tinning the tip, the 3-second technique, good vs bad joints, beginner mistakes, fixing mistakes and safety.\n\nChapters:\n0:00 Intro\n0:14 What you need\n0:32 Leaded vs lead-free\n0:54 Temperature\n1:11 Tin the tip\n1:26 How to solder a joint\n1:45 Good vs bad joints\n2:02 Beginner mistakes\n2:23 Fixing mistakes\n2:42 Safety\n3:03 Your first project\n3:20 Outro\n\nS",
-   "views": 40,
-   "likes": 0,
+   "views": 55,
+   "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=U2wZw34_Cyg",
    "thumb": "assets/yt/U2wZw34_Cyg.webp"
@@ -47,7 +69,7 @@
    "title": "The Cheapest Bed Adhesion Fix 🧼 #shorts",
    "published": "2026-12-30T11:00:36+00:00",
    "description": "Prints not sticking? Wash your PEI plate with dish soap and water. Fingerprints are the enemy. #shorts",
-   "views": 30,
+   "views": 34,
    "likes": 1,
    "isShort": true,
    "url": "https://www.youtube.com/shorts/QQXut1RLWdQ",
@@ -58,7 +80,7 @@
    "title": "MQTT Explained: How Smart Home Devices Talk",
    "published": "2026-12-29T15:00:06+00:00",
    "description": "Publish and subscribe, brokers, topics and wildcards, Mosquitto, ESP32 code, QoS, retained messages, last will, Home Assistant discovery and security.\n\nChapters:\n0:00 Intro\n0:14 The big idea\n0:31 How a message travels\n0:53 Topics\n1:15 The broker\n1:33 ESP32 code\n1:43 Receiving commands\n2:01 Quality of service\n2:24 Retained messages\n2:46 Home Assistant\n3:02 Security\n3:19 Outro\n\nSources: mqtt.org; Ec",
-   "views": 10,
+   "views": 11,
    "likes": 1,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=S8L9mGu2Bg8",
@@ -102,7 +124,7 @@
    "title": "ESP32 Web Server: Control Anything From Your Phone",
    "published": "2026-12-27T15:00:23+00:00",
    "description": "Turn an ESP32 into a web server: station vs access point mode, how requests work, the code, live sensor values, mDNS names, files in flash and security tips.\n\nChapters:\n0:00 Intro\n0:16 What it is\n0:36 Two WiFi modes\n1:02 How it works\n1:27 The code\n1:37 Don't forget the loop\n1:59 Show sensor values\n2:17 Easy addresses\n2:37 Pages in flash\n2:57 Project ideas\n3:10 Security\n3:34 Outro\n\nSources: Espress",
-   "views": 26,
+   "views": 27,
    "likes": 0,
    "isShort": false,
    "url": "https://www.youtube.com/watch?v=PKR-f8RDhwM",
@@ -118,28 +140,6 @@
    "isShort": true,
    "url": "https://www.youtube.com/shorts/4DlcGui6e-E",
    "thumb": "assets/yt/4DlcGui6e-E.webp"
-  },
-  {
-   "id": "6auQgL36Uyk",
-   "title": "Why Your 3D Prints Don't Fit (and How to Fix It)",
-   "published": "2026-12-26T15:00:26+00:00",
-   "description": "Holes too small, elephant's foot, shrinkage, belts and flow: why 3D printed parts come out the wrong size, the 20 mm cube test and how to get perfect fits.\n\nChapters:\n0:00 Intro\n0:13 Why it happens\n0:27 Holes print small\n0:45 Fix the holes\n1:04 Elephant's foot\n1:19 Fix elephant's foot\n1:38 Shrinkage\n1:56 Calibration cube\n2:21 Belts\n2:38 Flow\n2:55 Tolerance test\n3:15 Design for fit\n3:34 Cheat sheet",
-   "views": 23,
-   "likes": 0,
-   "isShort": false,
-   "url": "https://www.youtube.com/watch?v=6auQgL36Uyk",
-   "thumb": "assets/yt/6auQgL36Uyk.webp"
-  },
-  {
-   "id": "_TjIahwoUOg",
-   "title": "This Nozzle Prints Up to 2x Faster ⚡ #shorts",
-   "published": "2026-12-26T11:00:28+00:00",
-   "description": "A 0.6 mm nozzle can print functional parts much faster and often stronger than the stock 0.4 mm. #shorts",
-   "views": 458,
-   "likes": 2,
-   "isShort": true,
-   "url": "https://www.youtube.com/shorts/_TjIahwoUOg",
-   "thumb": "assets/yt/_TjIahwoUOg.webp"
   }
  ]
 }
