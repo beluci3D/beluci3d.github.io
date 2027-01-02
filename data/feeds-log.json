@@ -1,9 +1,9 @@
 {
- "at": "2027-01-01T23:40:29.247Z",
+ "at": "2027-01-02T06:21:46.301Z",
  "log": [
   "uid über Modell-Link: 3937368763",
-  "YouTube ✓ 12 Videos (UCKCNgGTK-LnKHSqhgwfvYyA)",
   "MakerWorld API ✓ 8 Designs (uid 3937368763)",
-  "MakerWorld ✓ 8 Modelle gespeichert"
+  "MakerWorld ✓ 8 Modelle gespeichert",
+  "YouTube ✗ 503 Service Unavailable @ https://www.youtube.com/feeds/videos.xml?channel_id=UCKCNgGTK-LnKHSqhgwfvYyA"
  ]
 }
